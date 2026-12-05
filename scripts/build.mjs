@@ -228,8 +228,7 @@ const homeBody = `
 </div></section>
 
 <section id="episodios" aria-labelledby="t-ultimas"><div class="wrap">
-<div class="sec-head"><div><p class="kicker"><b>03</b> Episodios</p><h2 id="t-ultimas">Últimas conversaciones.</h2></div>
-<p class="lead">Los episodios más recientes, directo a YouTube. También están disponibles en Spotify.</p></div>
+<div class="sec-head"><div><p class="kicker"><b>03</b> Episodios</p><h2 id="t-ultimas">Últimas conversaciones.</h2></div></div>
 <div class="grid">${latest.map((e) => epCard(e, { where: 'latest', date: false })).join('')}</div>
 <div class="more">${ctaYouTube('btn--dark', 'Ver todos en YouTube', 'latest')}${ctaSpotify('btn--line', 'Escuchar en Spotify', 'latest')}</div>
 </div></section>
