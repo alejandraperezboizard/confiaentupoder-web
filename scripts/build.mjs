@@ -278,7 +278,7 @@ ${H.bio.map((p) => `<p class="lead">${esc(p)}</p>`).join('')}
 </div></div></section>
 
 <section class="alt" id="impacto" aria-labelledby="t-imp"><div class="wrap">
-<div class="sec-head"><div><p class="kicker"><b>08</b> Impacto</p><h2 id="t-imp">Reconocimientos y presencia.</h2></div>
+<div class="sec-head"><div><p class="kicker"><b>08</b> Impacto</p><h2 id="t-imp">El poder de amplificar ideas.</h2></div>
 </div>
 <div class="impact">
 <div><h3>El podcast</h3>${cfg.recognitions.podcast.map(milestone).join('')}
