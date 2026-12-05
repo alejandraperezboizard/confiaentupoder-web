@@ -95,7 +95,7 @@ function header(d) {
 
 function footer(d) {
   return `<footer class="foot"><div class="wrap">
-<div><img src="${rel(d)}assets/img/logo-blanco.png" alt="Confía en tu Poder con Ale Pérez" width="150" height="118" loading="lazy"><p class="small" style="margin-top:20px;max-width:22em">${esc(S.tagline)} Un podcast creado y conducido por ${esc(H.name)}.</p></div>
+<div><img src="${rel(d)}assets/img/logo-blanco.png" alt="Confía en tu Poder con Ale Pérez" width="150" height="118" loading="lazy"><p class="small" style="margin-top:20px;max-width:22em">${esc(S.tagline)} Un podcast creado por Ale Pérez.</p></div>
 <div><h4>Escucha</h4><ul>
 <li><a href="${L.youtubeSubscribe}" target="_blank" rel="noopener" ${track('click_youtube', 'data-where="footer"')}>Suscribirse en YouTube</a></li>
 <li><a href="${L.spotify}" target="_blank" rel="noopener" ${track('click_spotify', 'data-where="footer"')}>Seguir en Spotify</a></li></ul></div>
