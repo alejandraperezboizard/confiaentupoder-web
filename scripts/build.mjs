@@ -54,6 +54,15 @@ const catsOf = (id) => cats.filter((c) => c.eps.some((e) => e.id === id));
 // ---------- Componentes ----------
 const rel = (depth) => (depth ? '../'.repeat(depth) : './');
 const track = (ev, extra = '') => `data-ev="${ev}"${extra ? ' ' + extra : ''}`;
+// Tráfico hacia Visionarias: enlaces con UTM y evento GA4 click_visionarias.
+const utm = (url, camp) => { const [base, hash] = url.split('#'); return `${base}${base.includes('?') ? '&' : '?'}utm_source=confiaentupoder&utm_medium=web&utm_campaign=${camp}${hash ? '#' + hash : ''}`; };
+const visLink = (url, camp, where, cls, label) => `<a class="${cls}" href="${utm(url, camp)}" target="_blank" rel="noopener" ${track('click_visionarias', `data-where="${where}"`)}>${label}</a>`;
+const visBlock = (where) => `<aside class="vis" aria-label="Visionarias®"><div class="wrap"><div class="vis__in">
+<div><p class="kicker">Sigue el camino · Visionarias® The Creative Power Academy</p>
+<p class="vis__t">Despierta tu <em>poder creador.</em></p>
+<p class="vis__d">Una academia para aprender a transformar tus ideas, talentos y sueños en realidad.</p></div>
+<div class="btns">${visLink(L.visionariasPrograms, where, where, 'btn btn--dark', 'Explorar programas')}${visLink(L.visionarias, where, where + '-home', 'btn btn--line', 'Conoce Visionarias®')}</div>
+</div></div></aside>`;
 const ctaSpotify = (cls = 'btn--dark', label = 'Escúchanos en Spotify', where = '') =>
   `<a class="btn ${cls}" href="${L.spotify}" target="_blank" rel="noopener" ${track('click_spotify', `data-where="${where}"`)}>${svg('spotify', 'ico-sp')}<span>${label}</span></a>`;
 const ctaYouTube = (cls = 'btn--line', label = 'Suscríbete en YouTube', where = '') =>
@@ -92,7 +101,8 @@ function footer(d) {
 <li><a href="${L.spotify}" target="_blank" rel="noopener" ${track('click_spotify', 'data-where="footer"')}>Seguir en Spotify</a></li></ul></div>
 <div><h4>Temas</h4><ul>${cats.map((c) => `<li><a href="${rel(d)}temas/${c.slug}/">${esc(c.name)}</a></li>`).join('')}</ul></div>
 <div><h4>Conecta</h4><ul>
-<li><a href="${L.personalWeb}" target="_blank" rel="noopener" ${track('click_personal_web', 'data-where="footer"')}>Sobre ${esc(H.name)}</a></li>
+<li>${visLink(L.visionarias, 'footer', 'footer', '', 'Visionarias®')}</li>
+<li><a href="${utm(L.personalWeb, 'footer')}" target="_blank" rel="noopener" ${track('click_personal_web', 'data-where="footer"')}>Sobre ${esc(H.name)}</a></li>
 <li><a href="${L.speaking}" target="_blank" rel="noopener" ${track('click_speaking', 'data-where="footer"')}>Charlas y conferencias</a></li>
 <li><a href="${L.instagramPodcast}" target="_blank" rel="noopener" ${track('click_social', 'data-net="instagram-podcast"')}>Instagram</a></li>
 <li><a href="${L.linkedinPodcast}" target="_blank" rel="noopener" ${track('click_social', 'data-net="linkedin-podcast"')}>LinkedIn</a></li>
@@ -223,6 +233,7 @@ const homeBody = `
 <div class="grid">${latest.map((e) => epCard(e, { where: 'latest' })).join('')}</div>
 <div class="more">${ctaYouTube('btn--dark', 'Ver todos en YouTube', 'latest')}${ctaSpotify('btn--line', 'Escuchar en Spotify', 'latest')}</div>
 </div></section>
+${visBlock('home-episodios')}
 
 <section class="alt" id="temas" aria-labelledby="t-temas"><div class="wrap">
 <div class="sec-head"><div><p class="kicker"><b>04</b> Temas</p><h2 id="t-temas">Explora lo que te mueve.</h2></div>
@@ -262,8 +273,8 @@ const homeBody = `
 ${H.bio.map((p) => `<p class="lead">${esc(p)}</p>`).join('')}
 <div class="creds" aria-label="Formación">${H.credentials.map((c) => `<div class="cred"><b>${esc(c.title)}</b><span>${esc(c.org)}</span></div>`).join('')}</div>
 <p>Es autora de cuatro libros, entre ellos <em>El Éxito de Ser Tú</em> (Editorial Planeta, 2025), y sus libros suman más de 25.000 ejemplares vendidos.</p>
-<div class="btns" style="margin-top:30px"><a class="btn btn--dark" href="${L.personalWeb}" target="_blank" rel="noopener" ${track('click_personal_web', 'data-where="about"')}>Conoce más sobre ${esc(H.name)}</a></div>
-<div class="links-inline"><a class="arrow" href="${L.speaking}" target="_blank" rel="noopener" ${track('click_speaking', 'data-where="about"')}>Charlas y conferencias</a><a class="arrow" href="${L.linkedin}" target="_blank" rel="noopener" ${track('click_social', 'data-net="linkedin"')}>LinkedIn</a><a class="arrow" href="${L.instagram}" target="_blank" rel="noopener" ${track('click_social', 'data-net="instagram"')}>Instagram</a><a class="arrow" href="${L.visionarias}" target="_blank" rel="noopener" ${track('click_project', 'data-p="visionarias"')}>Visionarias®</a><a class="arrow" href="${L.aglaya}" target="_blank" rel="noopener" ${track('click_project', 'data-p="aglaya"')}>Aglaya®</a><a class="arrow" href="${L.book}" target="_blank" rel="noopener" ${track('click_project', 'data-p="libro"')}>El Éxito de Ser Tú</a></div>
+<div class="btns" style="margin-top:30px"><a class="btn btn--dark" href="${utm(L.personalWeb, 'about')}" target="_blank" rel="noopener" ${track('click_personal_web', 'data-where="about"')}>Conoce más sobre ${esc(H.name)}</a></div>
+<div class="links-inline"><a class="arrow" href="${L.speaking}" target="_blank" rel="noopener" ${track('click_speaking', 'data-where="about"')}>Charlas y conferencias</a><a class="arrow" href="${L.linkedin}" target="_blank" rel="noopener" ${track('click_social', 'data-net="linkedin"')}>LinkedIn</a><a class="arrow" href="${L.instagram}" target="_blank" rel="noopener" ${track('click_social', 'data-net="instagram"')}>Instagram</a><a class="arrow" href="${utm(L.visionarias, 'about')}" target="_blank" rel="noopener" ${track('click_visionarias', 'data-where="about"')}>Visionarias®</a><a class="arrow" href="${L.aglaya}" target="_blank" rel="noopener" ${track('click_project', 'data-p="aglaya"')}>Aglaya®</a><a class="arrow" href="${utm(L.book, 'about')}" target="_blank" rel="noopener" ${track('click_visionarias', 'data-where="about-libro"')}>El Éxito de Ser Tú</a></div>
 </div></div></section>
 
 <section class="alt" id="impacto" aria-labelledby="t-imp"><div class="wrap">
@@ -368,6 +379,7 @@ ${guests.length ? `<p class="small" style="margin-top:48px;max-width:60em">En es
 <p class="kicker">Sigue explorando</p><h2 style="margin-bottom:34px">Otros temas.</h2>
 <div class="othertopics">${others.map((o) => `<a href="../${o.slug}/">${esc(o.name)}</a>`).join('')}</div>
 </div></section>
+${visBlock('topic-' + c.slug)}
 <section class="dark close"><div class="wrap">
 <h2>Una conversación puede <em>cambiar</em> tu manera de ver el mundo.</h2>
 <div class="btns">${ctaYouTube('btn--light', 'Suscribirse en YouTube', 'topic-close')}${ctaSpotify('btn--ghost', 'Seguir en Spotify', 'topic-close')}</div>

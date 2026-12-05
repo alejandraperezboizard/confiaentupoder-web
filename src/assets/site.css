@@ -339,3 +339,13 @@ section{padding:clamp(72px,11vw,140px) 0}
 .pillars .pillars__br{margin-bottom:-10px}
 .pillars{row-gap:0}.pillars li{margin-bottom:10px}.pillars .pillars__br{margin:0}
 @media (max-width:700px){.pillars .pillars__br{display:none}}
+
+/* Visionarias: bloque "Sigue el camino" */
+.vis{padding:0 0 clamp(56px,8vw,96px)}
+.vis__in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:28px 48px;padding:clamp(28px,4vw,44px) clamp(24px,4vw,48px);background:var(--porcelana);border-left:2px solid var(--rosa)}
+.vis__in .kicker{margin-bottom:14px}
+.vis__t{font-family:var(--serif);font-size:clamp(1.5rem,2.6vw,2.1rem);line-height:1.15;margin:0 0 10px}
+.vis__t em{color:var(--taupe)}
+.vis__d{margin:0;max-width:34em;color:var(--tinta-2)}
+.vis .btns{margin:0}
+.t-list + .alt + .vis, .alt + .vis{padding-top:clamp(56px,8vw,96px)}
