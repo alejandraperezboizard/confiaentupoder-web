@@ -371,3 +371,4 @@ html{scroll-padding-top:100px}
 .vis__t em{color:var(--rosa)}
 .vis__d{color:var(--arena)}
 .alt + .vis, .t-list + .vis{padding-top:clamp(56px,8vw,96px)}
+.collab-lead p{margin:0 0 14px}.collab-lead p:last-child{margin:22px 0 0}

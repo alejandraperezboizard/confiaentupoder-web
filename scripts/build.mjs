@@ -300,8 +300,8 @@ ${cfg.testimonials.short.length ? `<p class="testi__short">${cfg.testimonials.sh
 </div></div></section>
 
 <section id="colaboraciones" aria-labelledby="t-col"><div class="wrap">
-<div class="sec-head"><div><p class="kicker"><b>09</b> Colaboraciones</p><h2 id="t-col">Construyamos algo juntos.</h2></div>
-<p class="lead">Trabajamos con marcas, organizaciones y medios que comparten nuestra mirada.</p></div>
+<div class="sec-head"><div><p class="kicker"><b>09</b> Colaboraciones</p><h2 id="t-col">Creemos algo extraordinario juntos.</h2></div>
+<div class="lead collab-lead"><p>Conecta tu marca con una comunidad inteligente, curiosa y comprometida con su crecimiento personal y profesional.</p><p>Juntos podemos crear contenidos, conversaciones y experiencias que generen valor, fortalezcan tu marca y dejen una huella positiva.</p><p><a class="btn btn--dark" href="#contacto" ${track('click_partner', 'data-where="collab"')}>Conviértete en partner →</a></p></div></div>
 <div class="collab-wrap"><figure class="collab-fig"><picture><source type="image/webp" srcset="assets/img/grabacion-confia-en-tu-poder-560.webp 560w, assets/img/grabacion-confia-en-tu-poder-900.webp 900w" sizes="(max-width:900px) 100vw, 40vw"><img src="assets/img/grabacion-confia-en-tu-poder-900.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="Set de grabación de Confía en tu Poder durante una conversación, con cámaras, luces y monitores"></picture><figcaption class="small">Detrás de cámaras: producción en audio y video.</figcaption></figure><div><div class="collab">${collabs.map(([t, d]) => `<a href="#contacto" data-tipo="${esc(t)}"><b>${t}</b><span>${d}</span></a>`).join('')}</div>
 <form class="cform" id="contacto" action="${L.contactForm}" method="POST"
 <input type="hidden" name="_subject" value="Nueva propuesta · Confía en tu Poder">
