@@ -221,7 +221,7 @@ const homeBody = `
 </div></section>
 
 <section class="alt" id="impacto-cifras" aria-labelledby="t-cifras"><div class="wrap">
-<div class="sec-head"><div><p class="kicker"><b>02</b> Nuestro impacto</p><h2 id="t-cifras">Un movimiento sin fronteras.</h2></div>
+<div class="sec-head"><div><p class="kicker"><b>02</b> Nuestro impacto</p><h2 id="t-cifras">Ideas que viajan.</h2></div>
 <p class="lead">Cada vez somos más quienes elegimos cuestionar lo establecido, expandir nuestra manera de pensar y descubrir nuevas posibilidades para nuestra vida.</p></div>
 <div class="stats">${statGroup(M.cumulative)}${statGroup(M.annual)}</div>
 <div class="wrapped" role="list" aria-label="Gráficas originales de Spotify Wrapped 2026">${M.annual.graphics.map(([n, alt]) => `<figure role="listitem"><picture><source type="image/webp" srcset="assets/img/spotify-wrapped-2026-${n}.webp"><img src="assets/img/spotify-wrapped-2026-${n}.jpg" width="600" height="800" loading="lazy" decoding="async" alt="Spotify Wrapped 2026, Confía en tu Poder. ${esc(alt)}"></picture></figure>`).join('')}</div>
