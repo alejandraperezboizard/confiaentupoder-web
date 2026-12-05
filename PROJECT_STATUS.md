@@ -36,3 +36,7 @@ data/config.json · data/videos.json · scripts/sync.mjs · scripts/build.mjs ·
 - Repo: https://github.com/alejandraperezboizard/confiaentupoder-web (código subido; build + sync YouTube OK en Actions).
 - Pendiente de Ale: hacer público el repo, Settings → Pages → Source: GitHub Actions, Custom domain www.confiaentupoder.com, Enforce HTTPS; DNS en GoDaddy.
 - La sesión no puede cambiar settings del repo ni crear repos (proxy). Tras activar Pages: re-run del workflow.
+
+## 5 dic: Visionarias
+- Bloque "Sigue el camino" tras Episodios (home) y en cada página de tema; Visionarias en footer. Texto tomado de visionarias.academy. UTM utm_source=confiaentupoder&utm_medium=web&utm_campaign=<ubicación>; evento GA4 click_visionarias (data-where).
+- LinkedIn del podcast en footer y sameAs.
