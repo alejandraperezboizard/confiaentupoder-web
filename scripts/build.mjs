@@ -111,7 +111,7 @@ document.addEventListener('toggle',function(e){var d=e.target;if(d.dataset&&d.da
 ${'{{PAGE_EVENT}}'}</script>`;
 }
 
-function page({ d, path, title, desc, body, ld, pageEvent = '' }) {
+function page({ d, path, title, desc, ogDesc, body, ld, pageEvent = '' }) {
   const canon = abs(path);
   const ga = analytics().replace('{{PAGE_EVENT}}', pageEvent);
   return `<!doctype html>
@@ -126,9 +126,9 @@ ${SITE ? `<link rel="canonical" href="${canon}">` : ''}
 <meta name="theme-color" content="#F0E7DE">
 <meta property="og:type" content="website"><meta property="og:locale" content="${S.locale}">
 <meta property="og:site_name" content="${esc(S.name)}"><meta property="og:title" content="${esc(title)}">
-<meta property="og:description" content="${esc(desc)}">${SITE ? `<meta property="og:url" content="${canon}">` : ''}
+<meta property="og:description" content="${esc(ogDesc || desc)}">${SITE ? `<meta property="og:url" content="${canon}">` : ''}
 <meta property="og:image" content="${abs('/assets/img/og-confia-en-tu-poder.jpg')}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title)}"><meta name="twitter:description" content="${esc(desc)}">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title)}"><meta name="twitter:description" content="${esc(ogDesc || desc)}">
 <link rel="icon" href="${rel(d)}assets/img/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="${rel(d)}assets/img/favicon.png">
 <link rel="preconnect" href="https://i.ytimg.com">
@@ -345,7 +345,7 @@ const PREVIEW = !!process.env.PREVIEW;
 const fixLinks = (h) => PREVIEW ? h.replace(/href="((?:\.\.\/|\.\/|temas\/)[^"#:]*\/)(#[^"]*)?"/g, (m, u, hash = '') => `href="${u}index.html${hash}"`).replace(/href="\.\/(#[^"]*)?"/g, (m, hash = '') => `href="./index.html${hash}"`) : h;
 const W = async (p, html) => { await mkdir(new URL(p.replace(/[^/]*$/, ''), out), { recursive: true }); await writeFile(new URL(p, out), p.endsWith('.html') ? fixLinks(html.replaceAll('{{V}}', ver)) : html); };
 
-await W('index.html', page({ d: 0, path: '/', title: `${S.name} · Podcast de ${H.name}`, desc: S.description, body: homeBody, ld: homeLd }));
+await W('index.html', page({ d: 0, path: '/', title: `${S.name} · Podcast de ${H.name}`, desc: S.description, ogDesc: S.shareDescription, body: homeBody, ld: homeLd }));
 
 for (const c of cats) {
   const others = cats.filter((x) => x.slug !== c.slug);
