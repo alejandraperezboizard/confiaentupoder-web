@@ -351,3 +351,7 @@ section{padding:clamp(72px,11vw,140px) 0}
 .t-list + .alt + .vis, .alt + .vis{padding-top:clamp(56px,8vw,96px)}
 @media (min-width:701px){.pillars{column-gap:8px}.pillars li{padding:7px 12px;font-size:.8rem}}
 @media (max-width:1100px){.pillars .pillars__br{display:none}}
+/* Testimonios: sección propia con fondo rosa suave del brandbook */
+.testi-sec{background:#DCC5B8}
+.testi-sec .testi{margin-top:0}
+.testi-sec figcaption,.testi-sec .testi__more span,.testi-sec .testi__lbl{color:#7A4A36}

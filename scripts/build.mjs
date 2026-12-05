@@ -286,7 +286,9 @@ ${H.bio.map((p) => `<p class="lead">${esc(p)}</p>`).join('')}
 <figcaption class="small">Times Square, Nueva York. Octubre de 2024.</figcaption></figure></div>
 <div><h3>+25.000 libros vendidos</h3>${cfg.recognitions.founder.map((m) => milestone({ ...m, date: (m.text.match(/\d{4}/) || [''])[0] })).join('')}</div>
 </div>
-<div class="testi" id="testimonios" aria-labelledby="t-testi">
+</div></section>
+<section class="testi-sec" aria-labelledby="t-testi"><div class="wrap">
+<div class="testi" id="testimonios">
 <h3 id="t-testi">Lo que dicen quienes escuchan</h3>
 <div class="testi__feat">${cfg.testimonials.featured.map((t) => `<figure><blockquote>“${esc(tTxt(t))}”</blockquote><figcaption>${t.name ? esc(t.name) : tSrc(t)}</figcaption></figure>`).join('')}</div>
 <p class="testi__lbl">Algunos de sus comentarios en Spotify</p>
