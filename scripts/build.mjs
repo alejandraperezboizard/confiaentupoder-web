@@ -254,7 +254,6 @@ ${visBlock('home-episodios')}
 <div><p class="kicker"><b>06</b> Manifiesto</p>
 <h2 id="t-man" class="sr">Más que un podcast</h2>
 <blockquote>Más que un podcast. <em class="hero__l">Una manera de ver el mundo.</em></blockquote>
-<p>Creemos que una conversación, una idea o una nueva perspectiva pueden cambiar el rumbo de nuestra vida.</p>
 <p>Confía en tu Poder® nace de la convicción de que, cuando expandimos nuestra manera de pensar, también expandimos nuestras posibilidades.</p>
 <p>Un espacio donde el liderazgo, la psicología, la neurociencia, la filosofía, la espiritualidad, la creatividad, la innovación, el emprendimiento y el bienestar se encuentran para abrir nuevas preguntas y explorar el potencial humano.</p>
 <p>Para quienes sienten curiosidad por el mundo, se atreven a cuestionar lo establecido y creen que siempre hay algo nuevo por aprender, descubrir y crear.</p>
