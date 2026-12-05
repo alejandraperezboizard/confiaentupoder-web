@@ -281,7 +281,7 @@ ${H.bio.map((p) => `<p class="lead">${esc(p)}</p>`).join('')}
 <div class="sec-head"><div><p class="kicker"><b>08</b> Impacto</p><h2 id="t-imp">El poder de amplificar ideas.</h2></div>
 </div>
 <div class="impact">
-<div><h3>El podcast</h3>${cfg.recognitions.podcast.map(milestone).join('')}
+<div><h3>+350.000 escuchas</h3>${cfg.recognitions.podcast.map(milestone).join('')}
 <figure class="ts"><picture><source type="image/webp" srcset="assets/img/times-square-confia-en-tu-poder-600.webp 600w, assets/img/times-square-confia-en-tu-poder-1000.webp 1000w" sizes="(max-width:900px) 100vw, 45vw"><img src="assets/img/times-square-confia-en-tu-poder-1000.jpg" width="1000" height="1136" loading="lazy" alt="Valla de Confía en tu Poder en Times Square, Nueva York, con el sello de Spotify; Alejandra Pérez Boizard de espaldas frente a la pantalla"></picture>
 <figcaption class="small">Times Square, Nueva York. Octubre de 2024.</figcaption></figure></div>
 <div><h3>+25.000 libros vendidos</h3>${cfg.recognitions.founder.map((m) => milestone({ ...m, date: (m.text.match(/\d{4}/) || [''])[0] })).join('')}</div>
