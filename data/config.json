@@ -1,0 +1,729 @@
+{
+  "site": {
+    "name": "Confía en tu Poder®",
+    "plainName": "Confía en tu Poder",
+    "siteUrl": "https://www.confiaentupoder.com",
+    "lang": "es",
+    "locale": "es_CL",
+    "tagline": "Conversaciones que expanden tu manera de ver el mundo.",
+    "description": "Confía en tu Poder® es el podcast creado y conducido por Alejandra Pérez Boizard. Conversaciones en español con expertos, pensadores y emprendedores sobre liderazgo, psicología, neurociencia, creatividad, propósito y potencial humano.",
+    "ga4": "",
+    "foundingLocation": "Santiago, Chile",
+    "inLanguage": "es"
+  },
+  "links": {
+    "spotify": "https://open.spotify.com/show/7ppd8FfHVVwtELSYdtrJwp",
+    "youtube": "https://www.youtube.com/channel/UCPUztHlQIy2nEdrewLydTyw",
+    "youtubeSubscribe": "https://www.youtube.com/channel/UCPUztHlQIy2nEdrewLydTyw?sub_confirmation=1",
+    "instagram": "https://www.instagram.com/aleperezboizard/",
+    "linkedin": "https://cl.linkedin.com/in/aleperezboizard",
+    "personalWeb": "https://www.visionarias.academy/sobre-ale/",
+    "visionarias": "https://www.visionarias.academy/",
+    "aglaya": "https://www.aglaya.cl/",
+    "book": "https://www.visionarias.academy/libro/",
+    "email": "info@aglaya.cl",
+    "speaking": "https://www.aleperezb.com/",
+    "contactForm": "https://formsubmit.co/info@aglaya.cl",
+    "instagramPodcast": "https://www.instagram.com/confiaentupoder_podcast/"
+  },
+  "youtube": {
+    "channelId": "UCPUztHlQIy2nEdrewLydTyw",
+    "podcastPlaylist": "PLAeol305h3F8",
+    "uploadsLongForm": "UULFPUztHlQIy2nEdrewLydTyw",
+    "latestCount": 6,
+    "exclude": [
+      "ok2jsiCs-Ps"
+    ],
+    "guestOverrides": {
+      "MTvNfvkkfx4": "Paula Labra",
+      "nA5fYFgOos0": "Nacho Navarrete",
+      "-8cnPfPyqOA": "Natalie Wilk"
+    }
+  },
+  "metrics": {
+    "cumulative": {
+      "label": "",
+      "asOf": "",
+      "items": [
+        {
+          "value": "300K+",
+          "label": "Escuchas"
+        },
+        {
+          "value": "55",
+          "label": "Países"
+        },
+        {
+          "value": "250+",
+          "label": "Valoraciones de 5 estrellas"
+        }
+      ]
+    },
+    "annual": {
+      "label": "Spotify Wrapped 2026",
+      "asOf": "",
+      "items": [
+        {
+          "value": "Top 2%",
+          "label": "Podcasts más compartidos"
+        },
+        {
+          "value": "Top 3%",
+          "label": "Más escuchados"
+        },
+        {
+          "value": "Top 5%",
+          "label": "Videos Spotify mundial 2026"
+        }
+      ],
+      "countries": [
+        "Chile",
+        "Argentina",
+        "España",
+        "México",
+        "Colombia"
+      ],
+      "note": "Datos de Spotify Wrapped 2026 para el programa “Confía en tu Poder. El Podcast de Ale Perez”. Son métricas anuales que comparan con otros programas de Spotify; no son un ranking general de audiencia.",
+      "graphics": [
+        [
+          "mas-recomendado",
+          "Más recomendado de 2026: tu contenido se compartió más que el del 98% de otros programas"
+        ],
+        [
+          "favorito-formato-largo",
+          "Favorito de formato largo de 2026: los fans reprodujeron tu programa por más tiempo que al 97% de otros programas"
+        ],
+        [
+          "tema-en-tendencia",
+          "Tema en tendencia de 2026: recibiste más comentarios que el 98% de otros programas"
+        ],
+        [
+          "top-videos",
+          "No nos sorprende que tu programa haya estado entre el 5% de los top videos en Spotify"
+        ],
+        [
+          "55-paises",
+          "Los fans no conocen fronteras: tu programa se reprodujo en 55 países de todo el mundo"
+        ],
+        [
+          "paises-principales",
+          "Tus países principales: Chile, Argentina, España, México y Colombia"
+        ]
+      ]
+    }
+  },
+  "recognitions": {
+    "podcast": [
+      {
+        "title": "Spotify Wrapped 2026",
+        "text": "Más recomendado de 2026 (más compartido que el 98% de otros programas), Favorito de formato largo de 2026 (97%) y entre el 5% de los top videos en Spotify.",
+        "date": "2026",
+        "url": "https://open.spotify.com/show/7ppd8FfHVVwtELSYdtrJwp"
+      },
+      {
+        "title": "Academia Spotify LATAM",
+        "text": "Parte de la Academia Spotify LATAM.",
+        "date": "2025",
+        "url": ""
+      },
+      {
+        "title": "Times Square, Nueva York",
+        "text": "Aparición en Times Square, Nueva York.",
+        "date": "Octubre de 2024",
+        "url": ""
+      }
+    ],
+    "founder": [
+      {
+        "title": "El Éxito de Ser Tú",
+        "text": "Editorial Planeta, 2025. Bestseller, cuarta edición. Top 5 Más Vendidos Chile, ranking de El Mercurio.",
+        "url": "https://www.visionarias.academy/libro/"
+      },
+      {
+        "title": "La Revolución del Bienestar",
+        "text": "Editorial Planeta, 2023, junto a Daniela Morel.",
+        "url": ""
+      },
+      {
+        "title": "Mi Viaje Consciente",
+        "text": "Editorial Trayecto, 2022, junto a Sofía Arrigoni. Séptima edición.",
+        "url": ""
+      },
+      {
+        "title": "Sincronía Lunar",
+        "text": "Editorial Planeta, 2021, junto a Daniela Morel. Bestseller de El Mercurio, tercera edición.",
+        "url": ""
+      }
+    ],
+    "founderNote": "Más de 25.000 libros vendidos."
+  },
+  "host": {
+    "name": "Alejandra Pérez Boizard",
+    "shortName": "Ale Pérez",
+    "jobTitle": "Autora, emprendedora y conferencista. Creadora y host de Confía en tu Poder®",
+    "bio": [
+      "Alejandra Pérez ha construido una trayectoria en la intersección entre los negocios, la innovación y el potencial humano.",
+      "Su experiencia en estrategia, creatividad y transformación, junto con su interés por comprender el comportamiento humano, le ha permitido desarrollar una mirada que conecta disciplinas, cuestiona paradigmas y explora nuevas posibilidades.",
+      "Desde esa curiosidad nace Confía en tu Poder®: un espacio para acercar ideas, conocimientos y perspectivas extraordinarias a quienes buscan expandir su manera de pensar, vivir, liderar y crear."
+    ],
+    "credentials": [
+      {
+        "title": "Ingeniería Comercial",
+        "org": "Pontificia Universidad Católica de Chile"
+      },
+      {
+        "title": "Minor en Psicología",
+        "org": "Pontificia Universidad Católica de Chile"
+      },
+      {
+        "title": "Máster en Innovation & Design Thinking",
+        "org": "ELISAVA · Universitat Pompeu Fabra, Barcelona"
+      },
+      {
+        "title": "Manager Coach",
+        "org": "Universidad Adolfo Ibáñez"
+      },
+      {
+        "title": "Neuroscience for Leadership and Emotional Mastery",
+        "org": "Stanford Continuing Studies"
+      }
+    ],
+    "sameAs": [
+      "https://www.instagram.com/aleperezboizard/",
+      "https://cl.linkedin.com/in/aleperezboizard",
+      "https://www.aleperezb.com/",
+      "https://www.visionarias.academy/sobre-ale/"
+    ]
+  },
+  "playlists": {
+    "PLPwSNFEm1e4g": "Liderazgo, Negocios e Innovación",
+    "PLIQ-uwI-PqGk": "Desarrollo Profesional, Emprendimiento y Marca Personal",
+    "PLIXSqgmLmB5E": "Autoconfianza, Valentía y Mentalidad",
+    "PLJsg_DLueTYU": "Bienestar, Cuerpo y Energía",
+    "PLbEVpy5ZFGFg": "Reinvención, Propósito y Poder Creador",
+    "PLJ-Hydlt2Pwo": "Manifestación, Abundancia y Espiritualidad",
+    "PLJMNXQME5uEs": "Finanzas, Inversiones y Relación con el dinero",
+    "PLTUeDW94zX1I": "Maternidad, Crianza y Fertilidad",
+    "PLDP7n_12rOog": "Amor, Relaciones y Vínculos"
+  },
+  "categories": [
+    {
+      "slug": "negocios-emprendimiento",
+      "name": "Negocios y Emprendimiento",
+      "short": "Ideas que se convierten en proyectos.",
+      "metaDescription": "Episodios de Confía en tu Poder® sobre emprendimiento y negocios: fundadoras y fundadores cuentan cómo pasaron de la idea a la acción, cómo venden y cómo crecen.",
+      "intro": "Conversaciones con fundadoras, fundadores y expertos en startups sobre lo que realmente implica crear un negocio: validar una idea, vender sin perder autenticidad, sostener el crecimiento y aprender del error. Historias concretas, con decisiones y aprendizajes que se pueden aplicar.",
+      "playlists": [
+        "PLIQ-uwI-PqGk"
+      ],
+      "include": [
+        "Y46KMHoke4I",
+        "F8PcYqwYwGg",
+        "1-tNCY7dI9k",
+        "35bh-zQ6v3A",
+        "-8cnPfPyqOA",
+        "rFtjBbl5bGw",
+        "MTvNfvkkfx4",
+        "KOHJZP1ndYo"
+      ],
+      "exclude": [
+        "B_Hx47Re-SU",
+        "wtawgdNJ9LY",
+        "ceEjFGUafdk"
+      ]
+    },
+    {
+      "slug": "marca-personal-liderazgo",
+      "name": "Marca Personal y Liderazgo",
+      "short": "Liderar con voz propia.",
+      "metaDescription": "Podcast sobre marca personal y liderazgo en español: cómo posicionarte, comunicar con autenticidad, contar historias y liderar desde quien eres.",
+      "intro": "Cómo construir una presencia profesional coherente con quien eres. Expertas en LinkedIn, storytelling, marca personal y liderazgo comparten herramientas para comunicar con claridad, exponerse sin miedo y ejercer un liderazgo propio, también desde la experiencia de las mujeres en sus carreras.",
+      "playlists": [
+        "PLPwSNFEm1e4g"
+      ],
+      "include": [
+        "B_Hx47Re-SU",
+        "wtawgdNJ9LY",
+        "ceEjFGUafdk",
+        "glsqJFqvzAE",
+        "n4hgyawMhT0",
+        "1-tNCY7dI9k"
+      ],
+      "exclude": [
+        "20auBTfPl3g"
+      ]
+    },
+    {
+      "slug": "creatividad-innovacion",
+      "name": "Creatividad e Innovación",
+      "short": "Imaginar lo que todavía no existe.",
+      "metaDescription": "Episodios sobre creatividad, innovación, futuro y neurociencia: cómo desbloquear el poder creativo y qué habilidades humanas seguirán siendo clave frente a la IA.",
+      "intro": "La creatividad como capacidad humana central, no como talento reservado a unos pocos. Conversaciones sobre cómo desbloquear el poder creador, anticipar el futuro con foresight, reinventar una carrera y entender qué habilidades humanas no reemplazará la inteligencia artificial.",
+      "playlists": [],
+      "include": [
+        "84jft1DVTRc",
+        "3l3jbvvrNRw",
+        "TjxRg_smdXw",
+        "PBAfCx-87P4",
+        "ihE2iLYeXoQ",
+        "20auBTfPl3g"
+      ],
+      "exclude": []
+    },
+    {
+      "slug": "mentalidad-poder-personal",
+      "name": "Mentalidad y Poder Personal",
+      "short": "Lo que creemos posible, cambia lo que hacemos.",
+      "metaDescription": "Podcast de mentalidad y autoconocimiento: disciplina, procrastinación, autoestima y cómo redefinir el éxito, con atletas, psicólogas y expertos.",
+      "intro": "Disciplina, hábitos, autoestima y la manera en que nos hablamos. Atletas de alto rendimiento, psicólogas y especialistas exploran por qué postergamos, cómo volver a empezar y cómo construir una confianza que no dependa de la aprobación externa.",
+      "playlists": [
+        "PLIXSqgmLmB5E"
+      ],
+      "include": [
+        "PDc1bAKMxTg",
+        "anDl5DKrAdc",
+        "35bh-zQ6v3A"
+      ],
+      "exclude": [
+        "20auBTfPl3g",
+        "Y46KMHoke4I",
+        "F8PcYqwYwGg",
+        "rFtjBbl5bGw"
+      ]
+    },
+    {
+      "slug": "autenticidad-bienestar",
+      "name": "Autenticidad y Bienestar",
+      "short": "Habitar el cuerpo, cuidar la mente.",
+      "metaDescription": "Episodios sobre bienestar integral: salud hormonal, estrés, ansiedad, relación con el cuerpo y la comida, con especialistas en salud y psicología.",
+      "intro": "El bienestar entendido como una base para crear, no como una tendencia. Especialistas en salud hormonal, nutrición, sexualidad, meditación y psicología conversan sobre cuerpo, energía y autenticidad, con información clara y sin fórmulas mágicas.",
+      "playlists": [
+        "PLJsg_DLueTYU",
+        "PLDP7n_12rOog"
+      ],
+      "include": [
+        "fLLgbF7mYlQ",
+        "bxim84smOys",
+        "KE_6Ksv6xwg",
+        "eYLNBw5SbjA"
+      ],
+      "exclude": [
+        "3l3jbvvrNRw",
+        "g284rURZIiU"
+      ]
+    },
+    {
+      "slug": "proposito-vida-con-intencion",
+      "name": "Propósito y Vida con Intención",
+      "short": "Elegir con sentido.",
+      "metaDescription": "Podcast sobre propósito, vocación y reinvención: cómo encontrar una carrera alineada con tus talentos y atreverte a cambiar de rumbo.",
+      "intro": "Vocación, reinvención y caminos no tradicionales. Personas que cambiaron de rumbo, artistas, escritoras y especialistas en carrera comparten cómo diseñar una vida alineada con los propios talentos y valores, y qué se necesita para sostener esa elección.",
+      "playlists": [
+        "PLbEVpy5ZFGFg",
+        "PLTUeDW94zX1I"
+      ],
+      "include": [
+        "PPn0xZormXE",
+        "KE_6Ksv6xwg",
+        "3pFzMUB4Ezc"
+      ],
+      "exclude": [
+        "20auBTfPl3g",
+        "84jft1DVTRc"
+      ]
+    },
+    {
+      "slug": "espiritualidad-consciencia",
+      "name": "Espiritualidad y Consciencia",
+      "short": "Preguntas grandes, miradas distintas.",
+      "metaDescription": "Episodios sobre espiritualidad y consciencia con mirada crítica: física cuántica, cábala, astrología, ley de atracción y cómo percibimos la realidad.",
+      "intro": "Un espacio para explorar las preguntas sobre la consciencia y la realidad desde distintas tradiciones y disciplinas, con curiosidad y pensamiento crítico. Conversaciones con una doctora en física cuántica, expertos en cábala, astrología y biogeometría, que a veces confirman y otras cuestionan lo que creemos.",
+      "playlists": [
+        "PLJ-Hydlt2Pwo"
+      ],
+      "include": [
+        "UOPMtBbuDGk",
+        "aRwPKWxADtM",
+        "qvxF_fIUEOA",
+        "4ZPmIviexbE"
+      ],
+      "exclude": [
+        "84jft1DVTRc",
+        "TjxRg_smdXw"
+      ]
+    },
+    {
+      "slug": "dinero-educacion-financiera",
+      "name": "Dinero y Educación Financiera",
+      "short": "Una relación más consciente con el dinero.",
+      "metaDescription": "Podcast de educación financiera en español: tranquilidad financiera, libertad económica, finanzas en pareja y la relación emocional con el dinero.",
+      "intro": "Finanzas personales explicadas con claridad y sin juicio. Expertas en inversión y educación financiera hablan de tranquilidad financiera, libertad económica, dinero en pareja y de cómo nuestras creencias influyen en las decisiones económicas.",
+      "playlists": [
+        "PLJMNXQME5uEs"
+      ],
+      "include": [
+        "g284rURZIiU",
+        "hhqX5v8Ogw0",
+        "05JVK8nUmx0"
+      ],
+      "exclude": [
+        "PPn0xZormXE"
+      ]
+    }
+  ],
+  "guests": [
+    {
+      "id": "Y46KMHoke4I",
+      "name": "Alejandra Mustakis",
+      "role": "Experta en emprendimiento",
+      "topic": "Cómo pasar de la idea a la acción"
+    },
+    {
+      "id": "4ZPmIviexbE",
+      "name": "Dra. Carla Hermann",
+      "role": "Doctora en física cuántica",
+      "topic": "Por qué tus pensamientos no crean realidad"
+    },
+    {
+      "id": "3l3jbvvrNRw",
+      "name": "Sofía Geyer",
+      "role": "Experta en neurociencia",
+      "topic": "Las habilidades humanas que la IA no podrá reemplazar"
+    },
+    {
+      "id": "PDc1bAKMxTg",
+      "name": "Natalia Duco",
+      "role": "Atleta de alto rendimiento",
+      "topic": "Cómo entrenar la disciplina y el hábito"
+    },
+    {
+      "id": "PPn0xZormXE",
+      "name": "Mario Sabán",
+      "role": "Experto en cábala",
+      "topic": "El mapa oculto de tu vida"
+    },
+    {
+      "id": "B_Hx47Re-SU",
+      "name": "Denisse Goldfarb",
+      "role": "Top Voice LinkedIn",
+      "topic": "Cómo posicionar tu perfil profesional"
+    },
+    {
+      "id": "fLLgbF7mYlQ",
+      "name": "Rut Nieves",
+      "role": "Escritora bestseller",
+      "topic": "Cómo recuperar tu poder y atreverte a brillar"
+    },
+    {
+      "id": "TjxRg_smdXw",
+      "name": "Leticia Setembro",
+      "role": "Futurista",
+      "topic": "Cómo reprogramar tu cerebro y anticipar lo que viene"
+    },
+    {
+      "id": "84jft1DVTRc",
+      "name": "Trini Guzmán",
+      "role": "Experta en creatividad",
+      "topic": "Cómo desbloquear tu poder creador"
+    },
+    {
+      "id": "05JVK8nUmx0",
+      "name": "Romina Capetillo",
+      "role": "Experta en finanzas",
+      "topic": "Cómo avanzar hacia la tranquilidad financiera"
+    },
+    {
+      "id": "bxim84smOys",
+      "name": "Nathaly Marcus",
+      "role": "Experta en salud hormonal",
+      "topic": "Lo que le pasa a tu cuerpo después de los 35"
+    },
+    {
+      "id": "3pFzMUB4Ezc",
+      "name": "Wendy Ramos",
+      "role": "Actriz y escritora",
+      "topic": "Cómo atreverte a cambiar de rumbo"
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Qué es Confía en tu Poder®?",
+      "a": "Confía en tu Poder® es un podcast en español creado y conducido por Alejandra Pérez Boizard. Reúne conversaciones con expertos, pensadores, emprendedores y personas extraordinarias sobre liderazgo, psicología, neurociencia, filosofía, espiritualidad, creatividad, innovación, emprendimiento, bienestar y potencial humano."
+    },
+    {
+      "q": "¿Quién conduce el podcast?",
+      "a": "Lo conduce su creadora, Alejandra Pérez Boizard: autora bestseller, emprendedora, conferencista internacional, Ingeniera Comercial de la Pontificia Universidad Católica de Chile y fundadora de Visionarias® y Aglaya®."
+    },
+    {
+      "q": "¿Dónde puedo escuchar o ver Confía en tu Poder®?",
+      "a": "Los episodios completos se publican en Spotify, en formato audio y video, y en YouTube. Esta web reúne los episodios por tema y enlaza directamente a cada plataforma."
+    },
+    {
+      "q": "¿De dónde es el podcast y en qué idioma se publica?",
+      "a": "Confía en tu Poder® nace en Chile y se publica en español. Según Spotify Wrapped 2026, durante 2026 se reprodujo en 55 países; sus principales países fueron Chile, Argentina, España, México y Colombia."
+    },
+    {
+      "q": "¿Sobre qué temas trata?",
+      "a": "Los episodios se organizan en ocho temas: negocios y emprendimiento; marca personal y liderazgo; creatividad e innovación; mentalidad y poder personal; autenticidad y bienestar; propósito y vida con intención; espiritualidad y consciencia; y dinero y educación financiera."
+    },
+    {
+      "q": "¿Cómo propongo una colaboración, un auspicio o un invitado?",
+      "a": "Escríbenos a través del formulario de la sección Colaboraciones, con una breve descripción de tu propuesta."
+    }
+  ],
+  "testimonials": {
+    "featured": [
+      {
+        "text": "Llegué a tu podcast y me cambió la vida, un episodio llevó a otro y a otro podcast y a otra apertura, y dos meses después sigo transformándome… Gracias de todo corazón por ser tan sincera y tan como tú en las entrevistas.",
+        "src": "msg",
+        "name": "Catalina M."
+      },
+      {
+        "text": "¡Qué excelente tu aporte con el podcast! No sé si dimensionas el nivel de impacto. Al menos en mi vida y en mi proceso actual, ha sido un regalo del universo. GRACIAS.",
+        "src": "msg",
+        "name": "Camila S."
+      },
+      {
+        "text": "¡Me encanta tu espontaneidad! Qué lata esos podcasts en que todo es maqueteado, tú eres única tal como eres, no cambies por la opinión de algunos. Oye tu corazón y lee el título de tu podcast y confía en tu poder, que es enorme.",
+        "src": "msg",
+        "name": "Francisca G."
+      },
+      {
+        "text": "Es una conversación relajada, cercana, real. Y desde ese lugar has logrado llegar a temas súper power con gente hermosa, siendo tú misma. Así que sigue así, porque esa esencia también es parte de lo lindo que has construido.",
+        "src": "msg",
+        "name": "Josefina P."
+      }
+    ],
+    "more": [
+      "¡Es que me encantan! Después de mucho rato de tener mi idea en mente de emprender me atreví, y pasé por todos los miedos y desigualdades que ustedes mencionan. Cada palabra de ustedes me hace sentir que debo seguir adelante.",
+      "Me encantó este capítulo, me sentí súper identificada con el crear y crecer con otros. No soy empresaria, soy terapeuta ocupacional, pero sí estoy en un momento donde quiero materializar un sueño y, como dicen, quiero tirarme a la piscina. Un abrazo, ¡son secas!",
+      "Qué temas más que interesantes, siempre despertando la curiosidad por saber más y ampliándonos.",
+      {
+        "text": "Hace mucho rato te quería escribir, ya que me topé con tu podcast y te juro que me ha servido un montón… Varios capítulos me han servido para respirar, sacar la cabeza bajo el agua, ordenarme y ver nuevas oportunidades laborales a partir de lo que soy.",
+        "src": "msg"
+      },
+      "Ufff, gracias. La maternidad es muy solitaria y ustedes la hacen más entendible.",
+      "Realmente me fascinó escuchar. Qué potentes historias para contar, pero además qué linda manera de transmitir sus aprendizajes. Nunca había escuchado a Natalia, pero ahora la admiro.",
+      {
+        "text": "Conocí tu podcast por este capítulo con la Lore y me quedé pegada. Ya escuché como tres entrevistas más. ¡Tremendo espacio el que sostienes, querida!",
+        "src": "msg"
+      },
+      {
+        "text": "Acabo de escuchar tu podcast. ¡Me encantó! Felicitaciones. Además, me resonó al 3000%… Me llegó en el minuto preciso.",
+        "src": "msg"
+      },
+      "Me encanta lo aterrizado de sus reflexiones, lo genuino del mensaje. Buenísimo el capítulo."
+    ],
+    "extra": [
+      {
+        "text": "Amo tus podcasts, los escucho mientras trabajo en casa y me han inspirado montones.",
+        "name": "Javiera"
+      },
+      {
+        "text": "Ale, yo encuentro que tu podcast es lo máximo. Se siente la cercanía que quieres transmitir…",
+        "src": "msg",
+        "name": "Constanza"
+      },
+      {
+        "text": "¡Muy bueno! Me impresiona cómo las mujeres que decidimos emprender tenemos una forma de vida tan parecida.",
+        "name": "Carolina"
+      },
+      {
+        "text": "Felicitaciones. ¡Muy bueno! Qué tema más importante. Me vino además demasiado bien para este momento…",
+        "src": "msg",
+        "name": "Clara"
+      },
+      {
+        "text": "Mi trote de hoy fue con este tremendo mensaje de fondo. Se pasaron los dos, me encantó.",
+        "src": "msg",
+        "name": "Sofía"
+      },
+      {
+        "text": "Gracias por hacer visible este tema incómodo. Me encantó.",
+        "name": "Camila"
+      },
+      {
+        "text": "Qué tremenda entrevista. Me encantó. Trae temas muy contingentes respecto a los vínculos, la historia personal, momentos ¡aha!",
+        "name": "Amalia"
+      },
+      {
+        "text": "¡Excelente tema! En especial la parte de cuidar nuestra salud financiera cuando se está en pareja. La importancia de ahorrar e invertir.",
+        "name": "Carla"
+      },
+      {
+        "text": "Ay, pero me encantó este capítulo, Natalia me cautivó... había escuchado su voz y no sabía quién era. ¡Por fin la encontré! Me hizo muy bien escucharlas. ¡De hecho las escucharé de nuevo! ¡Gracias, Ale!",
+        "name": "Fran"
+      },
+      {
+        "text": "Qué nivel, disfruté mucho escuchar y entender desde el porqué de tantas cosas. Gracias.",
+        "name": "Ximena"
+      },
+      {
+        "text": "Gracias, qué tremendo episodio, tanta información que me hizo cariñito. Son de gran ayuda y guía para nosotras.",
+        "name": "Margarita"
+      },
+      {
+        "text": "Me encantó. ¡Muy útil todo! Muy alineado con lo que estoy viviendo. ¡Gracias! Y a sacarle provecho a LinkedIn.",
+        "name": "Bárbara"
+      },
+      {
+        "text": "¡Amado capítulo! Demasiado nutritivo. ¡Me encantan los capítulos de este podcast!",
+        "name": "María José"
+      },
+      {
+        "text": "A nooo, secas, las amé. Tan de acuerdo con todo lo que se habló, y la dinámica entre las dos muy entretenida. Siguiendo.",
+        "name": "Francisca"
+      },
+      {
+        "text": "Maravilloso episodio. Muchos, muchos temas se tocaron, todos muy interesantes y valiosos. ¡Gracias!",
+        "name": "Josefa"
+      },
+      {
+        "text": "¡Buena entrevista! Hace mucho sentido y me reí mucho con la dinámica entre las dos.",
+        "name": "Carolina"
+      },
+      {
+        "text": "Woao, conseguí este podcast por casualidad y la verdad me ha encantado. Muchas gracias.",
+        "name": "Daniela"
+      },
+      {
+        "text": "Maravilloso capítulo, ambas admirables y referentes.",
+        "name": "Nicole"
+      },
+      {
+        "text": "¡Me encantó esta entrevista! Gracias, aprendí muchísimo.",
+        "name": "Natalia"
+      },
+      {
+        "text": "¡Me encantó! Me sirve mucho para prepararme. ¡Ídolas!",
+        "name": "Alicia"
+      },
+      {
+        "text": "Como todos tus capítulos, muy bueno.",
+        "name": "Paty"
+      },
+      {
+        "text": "Excelente... acá una nueva seguidora.",
+        "name": "Magdalena"
+      },
+      {
+        "text": "Excelente, felicitaciones, me aclaró un montón.",
+        "name": "Soledad"
+      }
+    ],
+    "short": [],
+    "source": "Comentarios públicos de oyentes en Spotify y mensajes directos recibidos por Ale, sin nombres. Transcritos con ajustes mínimos de ortografía; “…” indica un fragmento.",
+    "screens": [
+      {
+        "img": "testimonios/spotify-01.webp",
+        "w": 820,
+        "h": 249,
+        "alt": "Comentario de oyente en Spotify: Es que me encantan!! Después de mucho rato de tener mi idea en mente de emprender me atreví, y pasé por todos los miedos y desigualdades que uds mencionan, cada palabra de uds me hace sentir que debo seguir adelante."
+      },
+      {
+        "img": "testimonios/spotify-02.webp",
+        "w": 820,
+        "h": 288,
+        "alt": "Comentario de oyente en Spotify: Me encantó este capítulo, me sentí súper identificada con el crear y crecer con otros. No soy empresaria, soy terapeuta ocupacional, pero si estoy en un momento donde quiero materializar un sueño, y como dicen quiero tirarme a la piscina. Un abrazo, son secas!"
+      },
+      {
+        "img": "testimonios/spotify-03.webp",
+        "w": 820,
+        "h": 214,
+        "alt": "Comentario de oyente en Spotify: Qué temas más que interesante, siempre despertando la curiosidad por saber más y ampliándonos."
+      },
+      {
+        "img": "testimonios/spotify-04.webp",
+        "w": 820,
+        "h": 173,
+        "alt": "Comentario de oyente en Spotify: Ufff, gracias. La maternidad es muy solitaria y ustedes la hacen más entendible."
+      },
+      {
+        "img": "testimonios/spotify-05.webp",
+        "w": 820,
+        "h": 219,
+        "alt": "Comentario de oyente en Spotify: Realmente me fascinó escuchar. Que potentes historias para contar, pero además que linda manera de transmitir sus aprendizajes. Nunca había escuchado a Natalia, pero ahora la admiro."
+      },
+      {
+        "img": "testimonios/spotify-06.webp",
+        "w": 820,
+        "h": 232,
+        "alt": "Comentario de oyente en Spotify: Quedé sorprendida con la información que dieron en este episodio! Coherencia y rituales de bienestar con un respaldo profesional. Tomando apuntes del episodio! Quiero conocer más!"
+      },
+      {
+        "img": "testimonios/spotify-07.webp",
+        "w": 820,
+        "h": 182,
+        "alt": "Comentario de oyente en Spotify: Amo tus podcast, los escucho mientras trabajo en casa y me han inspirado montones."
+      },
+      {
+        "img": "testimonios/spotify-08.webp",
+        "w": 820,
+        "h": 134,
+        "alt": "Comentario de oyente en Spotify: Me encanta lo aterrizado de sus reflexiones, lo genuino del mensaje. Buenísimo el capítulo."
+      },
+      {
+        "img": "testimonios/spotify-09.webp",
+        "w": 820,
+        "h": 146,
+        "alt": "Comentario de oyente en Spotify: Me encantó! Gracias por lo auténtico de cada reflexión. Ambas mujeres atómicas! Gracias gracias."
+      },
+      {
+        "img": "testimonios/spotify-10.webp",
+        "w": 820,
+        "h": 173,
+        "alt": "Comentario de oyente en Spotify: Me faltan palabras para agradecer este episodio."
+      },
+      {
+        "img": "testimonios/spotify-11.webp",
+        "w": 820,
+        "h": 173,
+        "alt": "Comentario de oyente en Spotify: Muchas gracias!! Me ha encantado escucharos a ambos!! Muy útil toda la información, me confirman muchas cosas que estaba sintiendo."
+      },
+      {
+        "img": "testimonios/spotify-12.webp",
+        "w": 820,
+        "h": 122,
+        "alt": "Comentario de oyente en Spotify: Hoy caí en cuenta de muchas cosas... Excelente podcast e invitada. Gracias."
+      }
+    ],
+    "msgScreens": [
+      {
+        "img": "testimonios/mensaje-03.webp",
+        "w": 817,
+        "h": 297,
+        "alt": "Mensaje directo de oyente: Te cuento que empecé a escuchar tu podcast, desde el cap 1 y LO AMO! Me ha encantado de verdad! Todo me hace mucho sentido!"
+      },
+      {
+        "img": "testimonios/mensaje-04.webp",
+        "w": 820,
+        "h": 390,
+        "alt": "Mensaje directo de oyente: Gracias Ale, conocí tu podcast por este capítulo con la Lore y me quedé pegada! Ya escuché como tres entrevistas más. Tremendo espacio el que sostienes querida!"
+      },
+      {
+        "img": "testimonios/mensaje-05.webp",
+        "w": 820,
+        "h": 201,
+        "alt": "Mensaje directo de oyente: Nooooooo!!! Me estoy comiendo el podcast!!!!!! Amoooo"
+      },
+      {
+        "img": "testimonios/mensaje-06.webp",
+        "w": 820,
+        "h": 394,
+        "alt": "Mensaje directo de oyente: He gozado con los podcast! Me siento muy interpretada con algunas de tus emprendedoras entrevistadas. También soy una self made woman, con 40 años emprendiendo, mucho antes de Internet y las redes sociales"
+      },
+      {
+        "img": "testimonios/mensaje-07.webp",
+        "w": 659,
+        "h": 345,
+        "alt": "Mensaje directo de oyente: Me gusta que sea auténtico, que pueda surgir desde lo cotidiano, de lo fluido de la conversación. Siento que el podcast es lindo cuando te permites seguir tu esencia y autenticidad, mi reina hermosa."
+      },
+      {
+        "img": "testimonios/mensaje-08.webp",
+        "w": 750,
+        "h": 200,
+        "alt": "Mensaje directo de oyente: Hoy lo escuché. Me encantó!! Ahora lo está escuchando mi marido y le ha gustado tb"
+      }
+    ]
+  }
+}
