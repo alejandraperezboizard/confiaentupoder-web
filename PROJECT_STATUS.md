@@ -31,3 +31,8 @@ data/config.json · data/videos.json · scripts/sync.mjs · scripts/build.mjs ·
 - Sección "Lo que dicen quienes escuchan" dentro de Impacto. Datos en `data/config.json > testimonials` (featured 4, more 9 visibles, extra + short dentro de "Ver más").
 - Solo comentarios públicos de Spotify, atribución "Oyente en Spotify", sin nombres ni fotos, sin Review/aggregateRating en JSON-LD. Capturas originales en /mnt/project-files/fotos/testimonios/.
 - Mensajes privados (WhatsApp/Instagram): Ale autorizó usarlos (sin nombres). Se publican como "Mensaje directo de oyente", solo fragmentos de impacto, sin datos sensibles (diagnósticos, despidos, fechas). En config son objetos {text, src:"msg"}.
+
+## Publicación (5 dic 2026)
+- Repo: https://github.com/alejandraperezboizard/confiaentupoder-web (código subido; build + sync YouTube OK en Actions).
+- Pendiente de Ale: hacer público el repo, Settings → Pages → Source: GitHub Actions, Custom domain www.confiaentupoder.com, Enforce HTTPS; DNS en GoDaddy.
+- La sesión no puede cambiar settings del repo ni crear repos (proxy). Tras activar Pages: re-run del workflow.
