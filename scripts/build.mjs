@@ -61,7 +61,7 @@ const visBlock = (where) => `<aside class="vis" aria-label="Visionarias®"><div 
 <div><p class="kicker">Sigue el camino · Visionarias® The Creative Power Academy</p>
 <p class="vis__t">Despierta tu <em>poder creador.</em></p>
 <p class="vis__d">Una academia para aprender a transformar tus ideas, talentos y sueños en realidad.</p></div>
-<div class="btns">${visLink(L.visionariasPrograms, where, where, 'btn btn--dark', 'Explorar programas')}${visLink(L.visionarias, where, where + '-home', 'btn btn--line', 'Conoce Visionarias®')}</div>
+<div class="btns">${visLink(L.visionariasPrograms, where, where, 'btn btn--light', 'Explorar programas')}${visLink(L.visionarias, where, where + '-home', 'btn btn--ghost', 'Conoce Visionarias®')}</div>
 </div></div></aside>`;
 const ctaSpotify = (cls = 'btn--dark', label = 'Escúchanos en Spotify', where = '') =>
   `<a class="btn ${cls}" href="${L.spotify}" target="_blank" rel="noopener" ${track('click_spotify', `data-where="${where}"`)}>${svg('spotify', 'ico-sp')}<span>${label}</span></a>`;
@@ -375,11 +375,11 @@ for (const c of cats) {
 <div class="grid">${c.eps.map((e) => epCard(e, { where: 'topic-' + c.slug })).join('')}</div>
 ${guests.length ? `<p class="small" style="margin-top:48px;max-width:60em">En este tema conversamos con ${esc(guests.slice(0, -1).join(', '))}${guests.length > 1 ? ' y ' : ''}${esc(guests.slice(-1)[0])}.</p>` : ''}
 </div></section>
+${visBlock('topic-' + c.slug)}
 <section class="alt"><div class="wrap">
 <p class="kicker">Sigue explorando</p><h2 style="margin-bottom:34px">Otros temas.</h2>
 <div class="othertopics">${others.map((o) => `<a href="../${o.slug}/">${esc(o.name)}</a>`).join('')}</div>
 </div></section>
-${visBlock('topic-' + c.slug)}
 <section class="dark close"><div class="wrap">
 <h2>Una conversación puede <em>cambiar</em> tu manera de ver el mundo.</h2>
 <div class="btns">${ctaYouTube('btn--light', 'Suscribirse en YouTube', 'topic-close')}${ctaSpotify('btn--ghost', 'Seguir en Spotify', 'topic-close')}</div>

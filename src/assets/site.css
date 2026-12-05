@@ -363,3 +363,11 @@ html{scroll-padding-top:100px}
 .testi{scroll-margin-top:110px}
 @media (max-width:520px){html{scroll-padding-top:80px}.top .top__bar{height:80px}.brand img{height:56px}.menu__panel{top:80px}}
 .stat__s{display:block;margin-top:4px;font-size:.84rem;color:var(--tinta-2);opacity:.8}
+/* Visionarias: banda oscura de alto contraste */
+.vis{background:var(--tinta);color:var(--papel);padding:clamp(56px,8vw,96px) 0}
+.vis__in{background:transparent;border-left:0;padding:0}
+.vis .kicker{color:var(--arena)}.vis .kicker::before{background:var(--arena)}
+.vis__t{color:var(--papel);font-size:clamp(1.9rem,3.6vw,2.9rem)}
+.vis__t em{color:var(--rosa)}
+.vis__d{color:var(--arena)}
+.alt + .vis, .t-list + .vis{padding-top:clamp(56px,8vw,96px)}
