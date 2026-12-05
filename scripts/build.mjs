@@ -195,7 +195,7 @@ const siteLd = { '@type': 'WebSite', '@id': ID.site, name: S.name, url: abs('/')
 // ---------- Home ----------
 const M = cfg.metrics;
 const statGroup = (g) => `<div class="stats__group${g.label ? '' : ' stats__group--plain'}">${g.label ? `<h3>${esc(g.label)}${g.asOf ? ` <span>Actualizado: ${esc(g.asOf)}</span>` : ''}</h3>` : ''}
-${g.items.map((i) => `<div class="stat"><span class="stat__n">${esc(i.value)}</span><span class="stat__l">${esc(i.label)}</span></div>`).join('')}</div>`;
+${g.items.map((i) => `<div class="stat"><span class="stat__n">${esc(i.value)}</span><span class="stat__l">${esc(i.label)}${i.note ? `<span class="stat__s">${esc(i.note)}</span>` : ''}</span></div>`).join('')}</div>`;
 
 const milestone = (m) => `<div class="mil"><span class="mil__d">${esc(m.date || '')}</span><div><h4 class="mil__t">${m.url ? `<a href="${m.url}" target="_blank" rel="noopener">${esc(m.title)}</a>` : esc(m.title)}</h4><p>${esc(m.text)}</p></div></div>`;
 

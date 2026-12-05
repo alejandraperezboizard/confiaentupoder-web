@@ -362,3 +362,4 @@ html{scroll-padding-top:100px}
 .menu__panel{top:100px}
 .testi{scroll-margin-top:110px}
 @media (max-width:520px){html{scroll-padding-top:80px}.top .top__bar{height:80px}.brand img{height:56px}.menu__panel{top:80px}}
+.stat__s{display:block;margin-top:4px;font-size:.84rem;color:var(--tinta-2);opacity:.8}

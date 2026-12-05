@@ -54,7 +54,8 @@
         },
         {
           "value": "55",
-          "label": "Países"
+          "label": "Países",
+          "note": "Escuchado globalmente"
         },
         {
           "value": "250+",
