@@ -236,8 +236,8 @@ const homeBody = `
 ${visBlock('home-episodios')}
 
 <section class="alt" id="temas" aria-labelledby="t-temas"><div class="wrap">
-<div class="sec-head"><div><p class="kicker"><b>04</b> Temas</p><h2 id="t-temas">Explora lo que te mueve.</h2></div>
-<p class="lead">Ocho territorios para entrar al podcast según lo que hoy te interesa. Cada conversación puede pertenecer a más de uno.</p></div>
+<div class="sec-head"><div><p class="kicker"><b>04</b> Temas</p><h2 id="t-temas">Sigue tu curiosidad.</h2></div>
+<p class="lead">Distintas disciplinas. Nuevas perspectivas. Infinitas posibilidades.</p></div>
 <div class="topics">${cats.map((c, i) => `<details class="topic" data-topic="${c.slug}"><summary><span class="topic__n">${String(i + 1).padStart(2, '0')}</span><span><span class="topic__name">${esc(c.name)}</span><span class="topic__short">${esc(c.short)} ${c.eps.length} episodios.</span></span><span class="topic__plus" aria-hidden="true">+</span></summary>
 <div class="topic__body"><div class="grid">${c.eps.slice(0, 4).map((e) => epCard(e, { where: 'home-' + c.slug })).join('')}</div>
 <p class="topic__foot"><a class="arrow" href="temas/${c.slug}/">Ver los ${c.eps.length} episodios de ${esc(c.name)} →</a></p></div></details>`).join('')}</div>
