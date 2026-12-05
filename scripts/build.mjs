@@ -212,7 +212,7 @@ const homeBody = `
 <section class="hero"><div class="wrap">
 <div>
 <h1><span class="hero__l">Expande tu mente.</span> <em class="hero__l">Expande tus posibilidades.</em></h1>
-<p class="lead">Conversaciones con expertos, pensadores y personas extraordinarias que te invitan a cuestionar lo establecido, descubrir nuevas perspectivas y confiar en tu capacidad de crear la vida que imaginas.</p>
+<p class="lead">Conversaciones con expertos, líderes y personas extraordinarias que te invitan a cuestionar lo establecido, descubrir nuevas perspectivas y confiar en tu capacidad de crear la vida que imaginas.</p>
 <p class="hero__by">Un podcast creado y conducido por Ale Pérez.</p>
 <div class="btns">${ctaYouTube('btn--dark', 'Suscribirme en YouTube', 'hero')}${ctaSpotify('btn--line', 'Escuchar en Spotify', 'hero')}</div>
 </div>
