@@ -63,16 +63,16 @@
       ]
     },
     "annual": {
-      "label": "Spotify Wrapped 2026",
+      "label": "SPOTIFY WRAPPED 2026",
       "asOf": "",
       "items": [
         {
           "value": "Top 2%",
-          "label": "Podcasts más compartidos"
+          "label": "Podcasts más compartidos del mundo"
         },
         {
           "value": "Top 3%",
-          "label": "Más escuchados"
+          "label": "Más escuchados global"
         },
         {
           "value": "Top 5%",
