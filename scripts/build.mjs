@@ -68,12 +68,12 @@ const ctaSpotify = (cls = 'btn--dark', label = 'Escúchanos en Spotify', where =
 const ctaYouTube = (cls = 'btn--line', label = 'Suscríbete en YouTube', where = '') =>
   `<a class="btn ${cls}" href="${L.youtubeSubscribe}" target="_blank" rel="noopener" ${track('click_youtube', `data-where="${where}"`)}>${svg('youtube', 'ico-yt')}<span>${label}</span></a>`;
 
-function epCard(e, { h = 'h3', where = '' } = {}) {
+function epCard(e, { h = 'h3', where = '', date = true } = {}) {
   const alt = e.guest ? `Miniatura del episodio con ${e.guest}` : `Miniatura del episodio ${e.title}`;
   return `<article class="ep"><a href="${watch(e.id)}" target="_blank" rel="noopener" ${track('click_episode', `data-id="${e.id}" data-where="${where}"`)}>
 <div class="ep__img"><img src="${thumb(e.id, 'mqdefault')}" srcset="${thumb(e.id, 'mqdefault')} 320w, ${thumb(e.id)} 480w" sizes="(max-width:700px) 100vw, 380px" width="480" height="270" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('noimg')" alt="${esc(alt)}"><span class="ep__play">${svg('youtube', '')}Ver</span></div>
 ${e.guest ? `<span class="ep__guest">${esc(e.guest)}</span>` : ''}<${h} class="ep__title">${esc(e.title)}<span class="sr"> (abre en YouTube)</span></${h}>
-<time class="ep__date" datetime="${(e.published || '').slice(0, 10)}">${fmtDate(e.published)}</time></a></article>`;
+${date ? `<time class="ep__date" datetime="${(e.published || '').slice(0, 10)}">${fmtDate(e.published)}</time>` : ''}</a></article>`;
 }
 
 const navItems = (d) => [
@@ -230,7 +230,7 @@ const homeBody = `
 <section id="episodios" aria-labelledby="t-ultimas"><div class="wrap">
 <div class="sec-head"><div><p class="kicker"><b>03</b> Episodios</p><h2 id="t-ultimas">Últimas conversaciones.</h2></div>
 <p class="lead">Los episodios más recientes, directo a YouTube. También están disponibles en Spotify.</p></div>
-<div class="grid">${latest.map((e) => epCard(e, { where: 'latest' })).join('')}</div>
+<div class="grid">${latest.map((e) => epCard(e, { where: 'latest', date: false })).join('')}</div>
 <div class="more">${ctaYouTube('btn--dark', 'Ver todos en YouTube', 'latest')}${ctaSpotify('btn--line', 'Escuchar en Spotify', 'latest')}</div>
 </div></section>
 ${visBlock('home-episodios')}
