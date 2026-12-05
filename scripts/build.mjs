@@ -95,7 +95,7 @@ function footer(d) {
 <li><a href="${L.personalWeb}" target="_blank" rel="noopener" ${track('click_personal_web', 'data-where="footer"')}>Sobre ${esc(H.name)}</a></li>
 <li><a href="${L.speaking}" target="_blank" rel="noopener" ${track('click_speaking', 'data-where="footer"')}>Charlas y conferencias</a></li>
 <li><a href="${L.instagramPodcast}" target="_blank" rel="noopener" ${track('click_social', 'data-net="instagram-podcast"')}>Instagram</a></li>
-<li><a href="${L.linkedin}" target="_blank" rel="noopener" ${track('click_social', 'data-net="linkedin"')}>LinkedIn</a></li>
+<li><a href="${L.linkedinPodcast}" target="_blank" rel="noopener" ${track('click_social', 'data-net="linkedin-podcast"')}>LinkedIn</a></li>
 <li><a href="${rel(d)}#contacto">Contacto</a></li></ul></div>
 <div class="foot__legal"><span>© ${YEAR} Confía en tu Poder®. Todos los derechos reservados. Confía en tu Poder® es una marca registrada.</span>
 <span>Spotify y YouTube son marcas de sus respectivos propietarios. ${GA4 ? 'Este sitio usa Google Analytics para medir visitas de forma agregada.' : 'Este sitio no usa cookies propias.'}</span></div>
@@ -174,7 +174,7 @@ const podLd = {
   author: { '@id': ID.host }, creator: { '@id': ID.host },
   countryOfOrigin: { '@type': 'Country', name: 'Chile' },
   genre: ['Desarrollo personal', 'Liderazgo', 'Emprendimiento', 'Psicología', 'Creatividad', 'Espiritualidad'],
-  sameAs: [L.spotify, L.youtube, L.instagramPodcast],
+  sameAs: [L.spotify, L.youtube, L.instagramPodcast, L.linkedinPodcast],
 };
 const orgLd = [
   { '@type': 'Organization', '@id': ID.vis, name: 'Visionarias', url: L.visionarias, founder: { '@id': ID.host } },
