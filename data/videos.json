@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T11:03:45.307Z",
+ "updatedAt": "2026-12-07T11:21:05.347Z",
  "source": "sync",
  "videos": {
   "bxim84smOys": {
@@ -91,7 +91,7 @@
    "published": "2025-09-15T14:31:01+00:00"
   },
   "wKZM1OX3-eg": {
-   "title": "#38 ¿Cómo transformar tu relación con la comida para una vida más plena? con Camila Quevedo",
+   "title": "Nutricionista: Cómo Comer Sin Culpa y Sanar tu Relación con la Comida - Camila Quevedo",
    "published": "2025-04-03T21:00:06+00:00"
   },
   "eYLNBw5SbjA": {
@@ -127,7 +127,7 @@
    "published": "2025-09-26T15:50:01+00:00"
   },
   "jX9zKP4wGXU": {
-   "title": "#4 ¿Cómo sentirnos que somos suficiente? Con José Lacámara",
+   "title": "Psicóloga Clínica: Cómo Dejar de Exigirte y Sentirte Suficiente - José Lacámara",
    "published": "2025-09-15T14:19:23+00:00"
   },
   "F8PcYqwYwGg": {
@@ -135,7 +135,7 @@
    "published": "2025-03-13T21:00:08+00:00"
   },
   "v-yrlR4U-Rk": {
-   "title": "#35 ¿Cómo dejar de boicotearnos y aumentar nuestra autoestima? Con Luz Riesco",
+   "title": "Modelo con Vitiligo: Cómo Dejar de Boicotearte y Aceptarte - Luz Riesco",
    "published": "2025-03-07T12:15:16+00:00"
   },
   "B_Hx47Re-SU": {
@@ -187,7 +187,7 @@
    "published": "2024-11-03T22:15:35+00:00"
   },
   "n4hgyawMhT0": {
-   "title": "#1 ¿Cómo sacar tu propia voz y expresarte de forma auténtica? Con Daniela Espinoza",
+   "title": "Experta en Comunicación: Cómo Sacar tu Propia Voz y Perder el Miedo - Daniela Espinoza",
    "published": "2025-09-15T14:11:57+00:00"
   },
   "glsqJFqvzAE": {
@@ -195,7 +195,7 @@
    "published": "2025-09-15T14:06:52+00:00"
   },
   "ok2jsiCs-Ps": {
-   "title": "¿Cómo liderar desde tu intuición (y no desde la autoexigencia)? ✨",
+   "title": "Psicóloga Clínica: Cómo Liderar desde tu Intuición sin Autoexigirte - Fran Vargas",
    "published": "2025-07-03T22:01:00+00:00"
   },
   "ihE2iLYeXoQ": {
@@ -213,6 +213,22 @@
   "eM0ThTwQdHw": {
    "title": "Bailarina y Emprendedora: Cómo Conquistarte a ti Misma - Thati Lira",
    "published": "2025-09-15T14:32:58+00:00"
+  },
+  "DrnoFxxSsRk": {
+   "title": "Kinesióloga: Cómo Corregir tu Postura y Eliminar el Dolor - Jose Kutscher",
+   "published": "2025-04-17T22:58:57+00:00"
+  },
+  "XflILMhZpUI": {
+   "title": "Astrólogo: Cómo Conocerte a Través de tu Carta Astral - Álvaro Norambuena",
+   "published": "2025-09-15T14:21:41+00:00"
+  },
+  "JJAuaGZ6ZU0": {
+   "title": "Profesora de Inglés: Cómo Transformar tu Pasión en un Negocio - Kika Kelly",
+   "published": "2025-03-03T15:24:06+00:00"
+  },
+  "WLi3eWNALSs": {
+   "title": "Psicóloga y Autora: ¿Por Qué la Adolescencia Hoy es Tan Desafiante? - Jose Lacamara",
+   "published": "2025-06-19T21:00:06+00:00"
   }
  },
  "playlists": {
@@ -294,7 +310,8 @@
    "X81ngYKnyDs",
    "wKZM1OX3-eg",
    "bxim84smOys",
-   "3l3jbvvrNRw"
+   "3l3jbvvrNRw",
+   "DrnoFxxSsRk"
   ],
   "PLbEVpy5ZFGFg": [
    "KE_6Ksv6xwg",
@@ -304,7 +321,9 @@
    "3pFzMUB4Ezc",
    "20auBTfPl3g",
    "84jft1DVTRc",
-   "eM0ThTwQdHw"
+   "eM0ThTwQdHw",
+   "XflILMhZpUI",
+   "JJAuaGZ6ZU0"
   ],
   "PLJ-Hydlt2Pwo": [
    "PPn0xZormXE",
@@ -324,6 +343,7 @@
   "PLTUeDW94zX1I": [
    "KE_6Ksv6xwg",
    "eYLNBw5SbjA",
+   "WLi3eWNALSs",
    "GAqqHXi704I",
    "jI-PN0RczF4",
    "P3VffBJanvs"
