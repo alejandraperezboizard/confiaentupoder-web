@@ -217,7 +217,7 @@ const homeBody = `
 <div class="btns">${ctaYouTube('btn--dark', 'Suscribirme en YouTube', 'hero')}${ctaSpotify('btn--line', 'Escuchar en Spotify', 'hero')}</div>
 </div>
 <figure class="hero__photo"><picture><source type="image/webp" srcset="assets/img/ale-hero-600.webp 600w, assets/img/ale-hero-900.webp 900w" sizes="(max-width:900px) 100vw, 40vw"><img src="assets/img/ale-hero-900.jpg" width="900" height="1237" alt="${esc(H.name)}, creadora y host de Confía en tu Poder, sentada en un sofá de cuero" fetchpriority="high"></picture>
-<figcaption>${esc(H.name)}, creadora</figcaption></figure>
+</figure>
 </div></section>
 
 <section class="alt" id="impacto-cifras" aria-labelledby="t-cifras"><div class="wrap">
@@ -264,7 +264,7 @@ ${visBlock('home-episodios')}
 </div></section>
 
 <section class="about" id="alejandra" aria-labelledby="t-ale"><div class="wrap">
-<figure><picture><source type="image/webp" srcset="assets/img/alejandra-perez-boizard-retrato-560.webp 560w, assets/img/alejandra-perez-boizard-retrato-900.webp 900w" sizes="(max-width:900px) 100vw, 34vw"><img src="assets/img/alejandra-perez-boizard-retrato-900.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="Retrato de ${esc(H.name)} sentada junto a una mesa de madera con flores"></picture><figcaption>${esc(H.name)}</figcaption></figure>
+<figure><picture><source type="image/webp" srcset="assets/img/alejandra-perez-boizard-retrato-560.webp 560w, assets/img/alejandra-perez-boizard-retrato-900.webp 900w" sizes="(max-width:900px) 100vw, 34vw"><img src="assets/img/alejandra-perez-boizard-retrato-900.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="Retrato de ${esc(H.name)} sentada junto a una mesa de madera con flores"></picture></figure>
 <div><p class="kicker"><b>07</b> Creadora y host</p>
 <h2 id="t-ale">Ale Pérez</h2>
 <ul class="roles"><li>Autora bestseller</li><li>Fundadora de Visionarias® y Aglaya®</li><li>Conferencista internacional</li></ul>
