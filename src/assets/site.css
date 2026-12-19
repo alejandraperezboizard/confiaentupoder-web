@@ -373,3 +373,7 @@ html{scroll-padding-top:100px}
 .alt + .vis, .t-list + .vis{padding-top:clamp(56px,8vw,96px)}
 .collab-lead p{margin:0 0 14px}.collab-lead p:last-child{margin:22px 0 0}
 .foot .small{color:#fff}
+/* Fotos principales del home con la misma forma que la foto de Sobre mí de aleperezb.com: alta (2:3), esquinas redondeadas arriba a la izquierda y abajo a la derecha (pedido de Ale, 19 dic) */
+.hero__photo img,.man-fig img,.about figure img,.ts img,.collab-fig img{aspect-ratio:2/3;object-fit:cover;border-top-left-radius:6rem;border-bottom-right-radius:6rem}
+.hero__photo::before{border-top-left-radius:6rem;border-bottom-right-radius:6rem}
+@media (max-width:767px){.hero__photo img,.man-fig img,.about figure img,.ts img,.collab-fig img,.hero__photo::before{border-top-left-radius:4rem;border-bottom-right-radius:4rem}.hero__photo img,.about figure img,.ts img,.collab-fig img{max-height:80vh}}
