@@ -159,7 +159,7 @@ ${path === '/' ? `<script>{const s=document.getElementById('cf-tipo');document.q
 }
 
 // ---------- Datos estructurados ----------
-const ID = { site: abs('/#website'), pod: abs('/#podcast'), host: abs('/#alejandra'), vis: 'https://www.visionarias.academy/#visionarias', agl: 'https://www.aglaya.cl/#aglaya' };
+const ID = { site: abs('/#website'), pod: abs('/#podcast'), host: 'https://www.aleperezb.com/#ale', vis: 'https://visionarias.academy/#visionarias', agl: 'https://www.aglaya.cl/#aglaya' };
 const epLd = (e) => ({
   '@type': 'PodcastEpisode', name: e.title, url: watch(e.id), datePublished: (e.published || '').slice(0, 10),
   image: thumb(e.id), inLanguage: 'es', partOfSeries: { '@id': ID.pod },
