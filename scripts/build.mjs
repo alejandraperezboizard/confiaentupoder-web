@@ -434,6 +434,8 @@ User-agent: CCBot
 Allow: /
 ${SITE ? `\nSitemap: ${SITE}/sitemap.xml\n` : ''}`;
 await W('robots.txt', robots);
+// Verificación de Google Search Console (archivo HTML de la cuenta de Ale; no borrar).
+await writeFile(new URL('google38d2853041ae5a9d.html', out), 'google-site-verification: google38d2853041ae5a9d.html');
 
 if (SITE) {
   const today = (cache.updatedAt || new Date().toISOString()).slice(0, 10);
