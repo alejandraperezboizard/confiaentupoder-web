@@ -729,5 +729,197 @@
         "alt": "Mensaje directo de oyente: Hoy lo escuché. Me encantó!! Ahora lo está escuchando mi marido y le ha gustado tb"
       }
     ]
+  },
+  "sponsorTypes": {
+    "sponsor": "Auspiciador",
+    "own-brand": "Auspiciador · Marca fundada por Alejandra Pérez Boizard",
+    "partner": "Aliado estratégico"
+  },
+  "sponsors": [
+    {
+      "id": "mkapas",
+      "name": "MKAPAS",
+      "type": "sponsor",
+      "url": "https://mkapas.cl/",
+      "description": "Comunidad chilena que potencia a mujeres emprendedoras con programas, herramientas y acompañamiento para hacer crecer su negocio.",
+      "logo": {
+        "img": "auspiciadores/mkapas.webp",
+        "w": 442,
+        "h": 108,
+        "alt": "Logo de MKAPAS"
+      },
+      "from": "",
+      "until": ""
+    },
+    {
+      "id": "aglaya",
+      "name": "Aglaya®",
+      "type": "own-brand",
+      "url": "https://aglaya.cl/",
+      "description": "Marca chilena de rituales, aromas, joyas y objetos creados con intención para una vida auténtica.",
+      "logo": {
+        "img": "auspiciadores/aglaya.webp",
+        "w": 800,
+        "h": 326,
+        "alt": "Logo de Aglaya, Essentials for Authentic Living"
+      },
+      "from": "",
+      "until": ""
+    }
+  ],
+  "sponsorship": {
+    "title": "Auspiciadores y alianzas de marca | Confía en tu Poder",
+    "metaDescription": "Auspicia Confía en tu Poder®, podcast en español de Alejandra Pérez Boizard escuchado en 55 países. Audiencia, canales y modalidades de colaboración para marcas.",
+    "intro": "Confía en tu Poder® reúne a personas curiosas en torno a conversaciones largas sobre liderazgo, innovación, psicología y potencial humano. Las marcas que nos acompañan se integran a esa conversación con respeto por quien escucha.",
+    "reasons": [
+      {
+        "value": "97%",
+        "title": "Atención que permanece",
+        "text": "Los oyentes reprodujeron el podcast por más tiempo que al 97% de otros programas en Spotify."
+      },
+      {
+        "value": "98%",
+        "title": "Ideas que se recomiendan",
+        "text": "El contenido se compartió más que el del 98% de otros programas en Spotify."
+      },
+      {
+        "value": "98%",
+        "title": "Una comunidad que participa",
+        "text": "El podcast recibió más comentarios que el 98% de otros programas en Spotify."
+      },
+      {
+        "value": "Top 5%",
+        "title": "Presencia en video",
+        "text": "Entre el 5% de los top videos en Spotify, además de los episodios completos en YouTube."
+      }
+    ],
+    "reasonsSource": "Fuente: Spotify Wrapped 2026. Son métricas anuales que comparan con otros programas de Spotify.",
+    "audience": {
+      "gender": [
+        [
+          "Mujeres",
+          64
+        ],
+        [
+          "Hombres",
+          36
+        ]
+      ],
+      "age": [
+        [
+          "Menos de 35",
+          11
+        ],
+        [
+          "35 a 44",
+          18
+        ],
+        [
+          "45 a 54",
+          25
+        ],
+        [
+          "55 a 64",
+          24
+        ],
+        [
+          "65 o más",
+          21
+        ]
+      ],
+      "countries": [
+        [
+          "Argentina",
+          25
+        ],
+        [
+          "México",
+          18
+        ],
+        [
+          "España",
+          14
+        ],
+        [
+          "Chile",
+          12
+        ],
+        [
+          "Colombia",
+          11
+        ],
+        [
+          "Estados Unidos",
+          5
+        ]
+      ],
+      "source": "Fuente: YouTube Analytics del canal, 22 de diciembre de 2025 al 21 de diciembre de 2026. Género y edad: porcentaje de espectadores identificados. Países: porcentaje de visualizaciones, orgánicas y promocionadas. Cifras redondeadas."
+    },
+    "channels": [
+      {
+        "name": "Spotify",
+        "text": "Episodios completos en audio y video.",
+        "link": "spotify",
+        "ev": "click_spotify"
+      },
+      {
+        "name": "YouTube",
+        "text": "Episodios completos en video y listas por tema.",
+        "link": "youtube",
+        "ev": "click_youtube"
+      },
+      {
+        "name": "Instagram",
+        "text": "La conversación y los episodios en @confiaentupoder_podcast.",
+        "link": "instagramPodcast",
+        "ev": "click_social"
+      },
+      {
+        "name": "LinkedIn",
+        "text": "Página del podcast para una audiencia profesional.",
+        "link": "linkedinPodcast",
+        "ev": "click_social"
+      },
+      {
+        "name": "confiaentupoder.com",
+        "text": "Logo y enlace de cada marca en el inicio y en esta página, durante su vigencia."
+      }
+    ],
+    "modalities": [
+      {
+        "name": "Episode Partner",
+        "text": "Tu marca acompaña un episodio cuyo tema conversa con lo que haces.",
+        "items": [
+          "Mención de la marca en el episodio",
+          "Enlace en la descripción del episodio"
+        ]
+      },
+      {
+        "name": "Season Partner",
+        "text": "Una presencia sostenida a lo largo de una temporada.",
+        "items": [
+          "Mención en los episodios de la temporada",
+          "Logo y enlace en esta web durante la vigencia"
+        ]
+      },
+      {
+        "name": "Brand Partnership",
+        "text": "Contenido creado en conjunto, desde una idea que interesa a la audiencia.",
+        "items": [
+          "Episodio especial o serie temática",
+          "Piezas para los canales del podcast"
+        ]
+      },
+      {
+        "name": "Strategic Partner",
+        "text": "Una alianza de largo plazo entre la marca y la plataforma.",
+        "items": [
+          "Proyecto conjunto y plan anual",
+          "Presencia en todos los canales"
+        ]
+      }
+    ],
+    "modalitiesNote": "El alcance de cada modalidad se define en la propuesta, según los objetivos de la marca.",
+    "principle": "La línea editorial de Confía en tu Poder® es independiente. Cada colaboración se identifica con transparencia y trabajamos con marcas afines a los valores del podcast."
   }
 }
