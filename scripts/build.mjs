@@ -55,7 +55,7 @@ const catsOf = (id) => cats.filter((c) => c.eps.some((e) => e.id === id));
 const rel = (depth) => (depth ? '../'.repeat(depth) : './');
 const track = (ev, extra = '') => `data-ev="${ev}"${extra ? ' ' + extra : ''}`;
 // Tráfico hacia Visionarias: enlaces con UTM y evento GA4 click_visionarias.
-const utm = (url, camp) => { const [base, hash] = url.split('#'); return `${base}${base.includes('?') ? '&' : '?'}utm_source=confiaentupoder&utm_medium=web&utm_campaign=${camp}${hash ? '#' + hash : ''}`; };
+const utm = (url, camp, medium = 'web', content = '') => { const [base, hash] = url.split('#'); return `${base}${base.includes('?') ? '&' : '?'}utm_source=confiaentupoder&utm_medium=${medium}&utm_campaign=${camp}${content ? '&utm_content=' + content : ''}${hash ? '#' + hash : ''}`; };
 const visLink = (url, camp, where, cls, label) => `<a class="${cls}" href="${utm(url, camp)}" target="_blank" rel="noopener" ${track('click_visionarias', `data-where="${where}"`)}>${label}</a>`;
 const visBlock = (where) => `<aside class="vis" aria-label="Visionarias®"><div class="wrap"><div class="vis__in">
 <div><p class="kicker">Sigue el camino · Visionarias® The Creative Power Academy</p>
@@ -63,6 +63,16 @@ const visBlock = (where) => `<aside class="vis" aria-label="Visionarias®"><div 
 <p class="vis__d">Una academia para aprender a transformar tus ideas, talentos y sueños en realidad.</p></div>
 <div class="btns">${visLink(L.visionariasPrograms, where, where, 'btn btn--light', 'Explorar programas')}${visLink(L.visionarias, where, where + '-home', 'btn btn--ghost', 'Conoce Visionarias®')}</div>
 </div></div></aside>`;
+// Auspiciadores: se gestionan en data/config.json > sponsors (ver PUBLICAR.md). Fuera de su vigencia (from/until) dejan de mostrarse solos.
+const todayCL = new Date().toLocaleDateString('en-CA', { timeZone: 'America/Santiago' });
+const sponsors = cfg.sponsors.filter((s) => (!s.from || s.from <= todayCL) && (!s.until || s.until >= todayCL));
+// Misma superficie visual para todos los logos, sea cual sea su proporción.
+const LOGO_AREA = 18000;
+const logoWidth = ({ w, h }) => Math.round(Math.sqrt(LOGO_AREA * (w / h)));
+const sponsorLabel = (s) => cfg.sponsorTypes[s.type] + (s.founder ? ` · Marca fundada por ${s.founder}` : '');
+const sponsorCard = (s, d, where, full = false) => `<li class="spon"><a class="spon__logo" href="${esc(utm(s.url, 'auspiciadores', 'auspicio', where))}" target="_blank" rel="sponsored noopener" ${track('click_sponsor', `data-sponsor="${s.id}" data-where="${where}"`)}><img src="${rel(d)}assets/img/${s.logo.img}" width="${s.logo.w}" height="${s.logo.h}" style="width:${logoWidth(s.logo)}px" loading="lazy" decoding="async" alt="${esc(s.logo.alt)}"><span class="sr"> (abre la web de ${esc(s.name)})</span></a>
+<p class="spon__type">${esc(sponsorLabel(s))}</p>${full ? `<h3>${esc(s.name)}</h3><p class="spon__d">${esc(s.description)}</p>` : ''}</li>`;
+const sponsorList = (d, where, full) => `<ul class="spons${full ? ' spons--full' : ''}" data-sponsors="${where}">${sponsors.map((s) => sponsorCard(s, d, where, full)).join('')}</ul>`;
 const ctaSpotify = (cls = 'btn--dark', label = 'Escúchanos en Spotify', where = '') =>
   `<a class="btn ${cls}" href="${L.spotify}" target="_blank" rel="noopener" ${track('click_spotify', `data-where="${where}"`)}>${svg('spotify', 'ico-sp')}<span>${label}</span></a>`;
 const ctaYouTube = (cls = 'btn--line', label = 'Suscríbete en YouTube', where = '') =>
@@ -78,7 +88,7 @@ ${date ? `<time class="ep__date" datetime="${(e.published || '').slice(0, 10)}">
 
 const navItems = (d) => [
   ['Episodios', `${rel(d)}#episodios`], ['Temas', `${rel(d)}#temas`], ['Sobre el podcast', `${rel(d)}#podcast`],
-  ['Impacto', `${rel(d)}#impacto`], ['Testimonios', `${rel(d)}#testimonios`], ['Colaboraciones', `${rel(d)}#colaboraciones`],
+  ['Impacto', `${rel(d)}#impacto`], ['Testimonios', `${rel(d)}#testimonios`], ['Colaboraciones', `${rel(d)}#colaboraciones`], ['Auspiciadores', `${rel(d)}auspiciadores/`],
 ];
 function header(d) {
   const links = navItems(d).map(([t, u]) => `<a href="${u}">${t}</a>`).join('');
@@ -106,6 +116,7 @@ function footer(d) {
 <li><a href="${L.speaking}" target="_blank" rel="noopener" ${track('click_speaking', 'data-where="footer"')}>Charlas y conferencias</a></li>
 <li><a href="${L.instagramPodcast}" target="_blank" rel="noopener" ${track('click_social', 'data-net="instagram-podcast"')}>Instagram</a></li>
 <li><a href="${L.linkedinPodcast}" target="_blank" rel="noopener" ${track('click_social', 'data-net="linkedin-podcast"')}>LinkedIn</a></li>
+<li><a href="${rel(d)}auspiciadores/">Auspiciadores</a></li>
 <li><a href="${rel(d)}#contacto">Contacto</a></li></ul></div>
 <div class="foot__legal"><span>© ${YEAR} Confía en tu Poder®. Todos los derechos reservados. Confía en tu Poder® es una marca registrada.</span>
 <span>Spotify y YouTube son marcas de sus respectivos propietarios. ${GA4 ? 'Este sitio usa Google Analytics para medir visitas de forma agregada.' : 'Este sitio no usa cookies propias.'}</span></div>
@@ -153,7 +164,8 @@ ${header(d)}
 ${body}
 </main>
 ${footer(d)}
-${path === '/' ? `<script>{const s=document.getElementById('cf-tipo');document.querySelectorAll('[data-tipo]').forEach(a=>a.addEventListener('click',()=>{if(s)s.value=a.dataset.tipo;setTimeout(()=>document.getElementById('cf-nombre')?.focus({preventScroll:true}),400)}));const f=document.getElementById('contacto');f&&f.addEventListener('submit',()=>{window.gtag&&gtag('event','generate_lead',{type:s?s.value:''})})}</script>` : ''}
+${body.includes('id="contacto"') ? `<script>{const s=document.getElementById('cf-tipo');document.querySelectorAll('[data-tipo]').forEach(a=>a.addEventListener('click',()=>{if(s)s.value=a.dataset.tipo;setTimeout(()=>document.getElementById('cf-nombre')?.focus({preventScroll:true}),400)}));const f=document.getElementById('contacto');f&&f.addEventListener('submit',()=>{window.gtag&&gtag('event','generate_lead',{type:s?s.value:'',form_location:f.dataset.where})})}</script>` : ''}
+${body.includes('data-sponsors') ? `<script>{const l=document.querySelector('[data-sponsors]');if(window.gtag&&window.IntersectionObserver)new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){o.disconnect();l.querySelectorAll('[data-sponsor]').forEach(a=>gtag('event','view_sponsor',{sponsor:a.dataset.sponsor,where:l.dataset.sponsors}))}},{threshold:.5}).observe(l)}</script>` : ''}
 </body>
 </html>`;
 }
@@ -190,6 +202,8 @@ const orgLd = [
   { '@type': 'Organization', '@id': ID.vis, name: 'Visionarias', url: L.visionarias, founder: { '@id': ID.host } },
   { '@type': 'Organization', '@id': ID.agl, name: 'Aglaya', url: L.aglaya, founder: { '@id': ID.host } },
 ];
+const sponsorsLd = sponsors.map((s) => (s.id === 'aglaya' ? { '@id': ID.agl } : { '@type': 'Organization', name: s.name, url: s.url, description: s.description, ...(s.founder ? { founder: { '@type': 'Person', name: s.founder } } : {}) }));
+podLd.sponsor = sponsorsLd;
 const siteLd = { '@type': 'WebSite', '@id': ID.site, name: S.name, url: abs('/'), inLanguage: 'es', publisher: { '@id': ID.host }, about: { '@id': ID.pod } };
 
 // ---------- Home ----------
@@ -208,6 +222,22 @@ const collabs = [
   ['Propuestas de invitados', 'Personas con una idea, una historia o una perspectiva que expanda la conversación.'],
 ];
 
+// Un solo formulario para toda la web: Colaboraciones (home) y /auspiciadores/ cambian solo título y opciones.
+const contactForm = ({ where, title, subject, options, other, submit, orgRequired = false, tipoLabel = 'Tipo de propuesta', orgLabel = 'Organización', placeholder = '' }) => `<form class="cform" id="contacto" data-where="${where}" action="${L.contactForm}" method="POST">
+<input type="hidden" name="_subject" value="${esc(subject)}">
+<input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="_next" value="${abs('/gracias/')}">
+<input type="hidden" name="origen" value="${where}">
+<input type="text" name="_honey" class="sr" tabindex="-1" autocomplete="off" aria-hidden="true">
+<h3 class="cform__t">${title}</h3>
+<div class="cform__row"><label for="cf-nombre">Nombre</label><input id="cf-nombre" name="nombre" required autocomplete="name"></div>
+<div class="cform__row"><label for="cf-email">Email</label><input id="cf-email" name="email" type="email" required autocomplete="email"></div>
+<div class="cform__row"><label for="cf-org">${orgLabel}${orgRequired ? '' : ' <span>(opcional)</span>'}</label><input id="cf-org" name="organizacion" autocomplete="organization"${orgRequired ? ' required' : ''}></div>
+<div class="cform__row"><label for="cf-tipo">${tipoLabel}</label><select id="cf-tipo" name="tipo" required>${placeholder ? `<option value="">${placeholder}</option>` : ''}${options.map((t) => `<option>${esc(t)}</option>`).join('')}<option>${other}</option></select></div>
+<div class="cform__row"><label for="cf-msg">Mensaje</label><textarea id="cf-msg" name="mensaje" rows="5" required></textarea></div>
+<button class="btn btn--dark" type="submit">${submit}</button>
+</form>`;
+
 const homeBody = `
 <section class="hero"><div class="wrap">
 <div>
@@ -225,6 +255,13 @@ const homeBody = `
 <p class="lead">Cada vez somos más quienes elegimos cuestionar lo establecido, expandir nuestra manera de pensar y descubrir nuevas posibilidades para nuestra vida.</p></div>
 <div class="stats">${statGroup(M.cumulative)}${statGroup(M.annual)}</div>
 <div class="wrapped" role="list" aria-label="Gráficas originales de Spotify Wrapped 2026">${M.annual.graphics.map(([n, alt]) => `<figure role="listitem"><picture><source type="image/webp" srcset="assets/img/spotify-wrapped-2026-${n}.webp"><img src="assets/img/spotify-wrapped-2026-${n}.jpg" width="600" height="800" loading="lazy" decoding="async" alt="Spotify Wrapped 2026, Confía en tu Poder. ${esc(alt)}"></picture></figure>`).join('')}</div>
+</div></section>
+
+<section class="spon-sec" id="auspiciadores" aria-labelledby="t-aus"><div class="wrap">
+<div class="spon-head"><p class="kicker">Auspiciadores</p><h2 id="t-aus">Marcas que creen en el poder de las ideas.</h2>
+<p class="lead">Gracias a quienes nos acompañan a expandir perspectivas y generar un impacto positivo.</p></div>
+${sponsorList(0, 'home')}
+<p class="spon-cta"><a class="arrow" href="./auspiciadores/" ${track('click_become_sponsor', 'data-where="home"')}>Conviértete en auspiciador</a></p>
 </div></section>
 
 <section id="episodios" aria-labelledby="t-ultimas"><div class="wrap">
@@ -303,19 +340,7 @@ ${cfg.testimonials.short.length ? `<p class="testi__short">${cfg.testimonials.sh
 <div class="sec-head"><div><p class="kicker"><b>09</b> Colaboraciones</p><h2 id="t-col">Creemos algo extraordinario juntos.</h2></div>
 <div class="lead collab-lead"><p>Conecta tu marca con una comunidad inteligente, curiosa y comprometida con su crecimiento personal y profesional.</p><p>Juntos podemos crear contenidos, conversaciones y experiencias que generen valor, fortalezcan tu marca y dejen una huella positiva.</p><p><a class="btn btn--dark" href="#contacto" ${track('click_partner', 'data-where="collab"')}>Conviértete en partner →</a></p></div></div>
 <div class="collab-wrap"><figure class="collab-fig"><picture><source type="image/webp" srcset="assets/img/grabacion-confia-en-tu-poder-560.webp 560w, assets/img/grabacion-confia-en-tu-poder-900.webp 900w" sizes="(max-width:900px) 100vw, 40vw"><img src="assets/img/grabacion-confia-en-tu-poder-900.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="Set de grabación de Confía en tu Poder durante una conversación, con cámaras, luces y monitores"></picture><figcaption class="small">Detrás de cámaras: producción en audio y video.</figcaption></figure><div><div class="collab">${collabs.map(([t, d]) => `<a href="#contacto" data-tipo="${esc(t)}"><b>${t}</b><span>${d}</span></a>`).join('')}</div>
-<form class="cform" id="contacto" action="${L.contactForm}" method="POST"
-<input type="hidden" name="_subject" value="Nueva propuesta · Confía en tu Poder">
-<input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false">
-<input type="hidden" name="_next" value="${abs('/gracias/')}">
-<input type="text" name="_honey" class="sr" tabindex="-1" autocomplete="off" aria-hidden="true">
-<h3 class="cform__t">Escríbenos</h3>
-<div class="cform__row"><label for="cf-nombre">Nombre</label><input id="cf-nombre" name="nombre" required autocomplete="name"></div>
-<div class="cform__row"><label for="cf-email">Email</label><input id="cf-email" name="email" type="email" required autocomplete="email"></div>
-<div class="cform__row"><label for="cf-org">Organización <span>(opcional)</span></label><input id="cf-org" name="organizacion" autocomplete="organization"></div>
-<div class="cform__row"><label for="cf-tipo">Tipo de propuesta</label><select id="cf-tipo" name="tipo" required>${collabs.map(([t]) => `<option>${t}</option>`).join('')}<option>Otro</option></select></div>
-<div class="cform__row"><label for="cf-msg">Mensaje</label><textarea id="cf-msg" name="mensaje" rows="5" required></textarea></div>
-<button class="btn btn--dark" type="submit">Enviar propuesta</button>
-</form>
+${contactForm({ where: 'colaboraciones', title: 'Escríbenos', subject: 'Nueva propuesta · Confía en tu Poder', options: collabs.map(([t]) => t), other: 'Otro', submit: 'Enviar propuesta' })}
 <p class="small" style="margin-top:22px">¿Buscas una charla o conferencia de ${esc(H.name)}? <a class="arrow" href="${L.speaking}" target="_blank" rel="noopener" ${track('click_speaking', 'data-where="collab"')}>Conoce sus charlas</a></p></div></div>
 </div></section>
 
@@ -403,6 +428,67 @@ ${visBlock('topic-' + c.slug)}
   }));
 }
 
+// ---------- Auspiciadores (media kit y landing comercial) ----------
+const P = cfg.sponsorship, A = P.audience;
+const bars = (title, src, rows) => { const max = Math.max(...rows.map((r) => r[1])); return `<div class="bars"><h3>${title} <span>en ${src}</span></h3><dl>${rows.map(([l, v]) => `<div><dt>${esc(l)}</dt><dd><span class="bars__b" style="width:${Math.round(v / max * 100)}%" aria-hidden="true"></span><span class="bars__v">${String(v).replace('.', ',')}%</span></dd></div>`).join('')}</dl></div>`; };
+const spBody = `
+<section class="t-hero sp-hero"><div class="wrap">
+<nav class="crumbs" aria-label="Ruta"><ol><li><a href="../">Inicio</a></li><li aria-current="page">Auspiciadores</li></ol></nav>
+<p class="kicker">Auspiciadores y alianzas</p>
+<h1>Tu marca, en conversaciones que expanden.</h1>
+<p class="lead">${esc(P.intro)}</p>
+<div class="btns"><a class="btn btn--dark" href="#contacto" ${track('click_become_sponsor', 'data-where="auspiciadores-hero"')}>Solicita una propuesta comercial</a><a class="btn btn--line" href="#audiencia">Conoce la audiencia</a></div>
+</div></section>
+
+<section class="alt" id="marcas" aria-labelledby="t-marcas"><div class="wrap">
+<div class="sec-head"><div><p class="kicker">Auspiciadores actuales</p><h2 id="t-marcas">Quienes nos acompañan hoy.</h2></div></div>
+${sponsorList(1, 'auspiciadores', true)}
+<p class="small spon-note">${visLink(L.visionarias, 'auspiciadores', 'auspiciadores', '', 'Visionarias®')}, la academia de ${esc(H.name)}, es parte del ecosistema propio del podcast y no un auspiciador externo.</p>
+</div></section>
+
+<section aria-labelledby="t-valor"><div class="wrap">
+<div class="sec-head"><div><p class="kicker">Por qué auspiciar</p><h2 id="t-valor">Una audiencia que se queda, comenta y comparte.</h2></div></div>
+<div class="why">${P.reasons.map((r) => `<div><span class="stat__n">${esc(r.value)}</span><h3>${esc(r.title)}</h3><p>${esc(r.text)}</p></div>`).join('')}</div>
+<p class="small why__src">${esc(P.reasonsSource)}</p>
+<div class="wrapped" role="list" aria-label="Gráficas originales de Spotify Wrapped 2026">${M.annual.graphics.filter(([n]) => n !== 'paises-principales').map(([n, alt]) => `<figure role="listitem"><picture><source type="image/webp" srcset="../assets/img/spotify-wrapped-2026-${n}.webp"><img src="../assets/img/spotify-wrapped-2026-${n}.jpg" width="600" height="800" loading="lazy" decoding="async" alt="Spotify Wrapped 2026, Confía en tu Poder. ${esc(alt)}"></picture></figure>`).join('')}</div>
+</div></section>
+
+<section class="alt" id="audiencia" aria-labelledby="t-aud"><div class="wrap">
+<div class="sec-head"><div><p class="kicker">Audiencia y alcance</p><h2 id="t-aud">En Spotify, una audiencia chilena con alcance internacional.</h2></div></div>
+<div class="aud-main"><p class="aud-main__n"><span>${esc(A.main.value)}</span> ${esc(A.main.label)}</p>
+<div><p class="lead">${esc(A.main.text)}</p></div></div>
+<div class="figs">${M.cumulative.items.map((i) => `<div><span class="stat__n">${esc(i.value)}</span><span class="stat__l">${esc(i.label)}</span></div>`).join('')}</div>
+<div class="bars-grid">${bars('Edad', 'Spotify', A.age)}</div>
+<p class="small bars__src">${esc(A.source)}</p>
+</div></section>
+
+<section aria-labelledby="t-can"><div class="wrap">
+<div class="sec-head"><div><p class="kicker">Canales</p><h2 id="t-can">Dónde vive la conversación.</h2></div></div>
+<ul class="chan">${P.channels.map((c) => `<li><h3>${c.link ? `<a href="${L[c.link]}" target="_blank" rel="noopener" ${track(c.ev, 'data-where="auspiciadores"')}>${esc(c.name)}</a>` : esc(c.name)}</h3><p>${esc(c.text)}</p></li>`).join('')}</ul>
+</div></section>
+
+<section class="dark" id="modalidades" aria-labelledby="t-mod"><div class="wrap">
+<div class="sec-head"><div><p class="kicker">Modalidades</p><h2 id="t-mod">Cuatro formas de colaborar.</h2></div><p class="lead">${esc(P.modalitiesNote)}</p></div>
+<div class="mods">${P.modalities.map((m) => `<a href="#contacto" data-tipo="${esc(m.name)}" ${track('select_modality', `data-modality="${esc(m.name)}"`)}><h3>${esc(m.name)}</h3><p>${esc(m.text)}</p><ul>${m.items.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></a>`).join('')}</div>
+</div></section>
+
+<section aria-labelledby="t-prop"><div class="wrap sp-form">
+<div><p class="kicker">Hablemos</p><h2 id="t-prop">Conversemos sobre tu marca.</h2>
+<p class="lead">Cuéntanos qué hace tu marca y qué te gustaría lograr. Con eso preparamos una propuesta a la medida.</p>
+<p class="sp-principle">${esc(P.principle)}</p></div>
+${contactForm({ where: 'auspiciadores', title: 'Solicita una propuesta comercial', subject: 'Solicitud de propuesta comercial · Auspiciadores', options: P.modalities.map((m) => m.name), other: 'Aún no lo sé', submit: 'Enviar solicitud', orgRequired: true, orgLabel: 'Marca o empresa', tipoLabel: 'Modalidad de interés', placeholder: 'Elige una opción' })}
+</div></section>`;
+await W('auspiciadores/index.html', page({ d: 1, path: '/auspiciadores/', title: P.title, desc: P.metaDescription, body: spBody, ld: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    { '@type': 'WebPage', '@id': abs('/auspiciadores/#webpage'), url: abs('/auspiciadores/'), name: P.title, description: P.metaDescription, inLanguage: 'es', isPartOf: { '@id': ID.site }, about: { '@id': ID.pod } },
+    { '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Inicio', item: abs('/') },
+      { '@type': 'ListItem', position: 2, name: 'Auspiciadores', item: abs('/auspiciadores/') }] },
+    podLd, { '@type': 'Person', '@id': ID.host, name: H.name, url: L.personalWeb, sameAs: H.sameAs }, orgLd[1], siteLd,
+  ],
+} }));
+
 await W('404.html', page({ d: 0, path: '/404.html', title: `Página no encontrada · ${S.name}`, desc: S.description, ld: { '@context': 'https://schema.org', ...siteLd },
   body: `<section class="t-hero"><div class="wrap"><p class="kicker">Error 404</p><h1>Esta página no existe.</h1><p class="lead">Pero hay muchas conversaciones esperándote.</p><div class="btns"><a class="btn btn--dark" href="/">Ir al inicio</a>${ctaSpotify('btn--line', 'Escuchar en Spotify', '404')}</div></div></section>` })
   .replace(/(href|src)="\.\/(?!\/)/g, '$1="/'));
@@ -439,7 +525,7 @@ await writeFile(new URL('google38d2853041ae5a9d.html', out), 'google-site-verifi
 
 if (SITE) {
   const today = (cache.updatedAt || new Date().toISOString()).slice(0, 10);
-  const urls = ['/', ...cats.map((c) => `/temas/${c.slug}/`)];
+  const urls = ['/', '/auspiciadores/', ...cats.map((c) => `/temas/${c.slug}/`)];
   await W('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `<url><loc>${SITE}${u}</loc><lastmod>${today}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 } else console.warn('⚠ SITE_URL vacío: se omiten canonical, og:url y sitemap.xml (solo para preview).');
 
@@ -454,6 +540,10 @@ await W('llms.txt', `# ${S.name}
 
 ## Temas
 ${cats.map((c) => `- [${c.name}](${abs(`/temas/${c.slug}/`)}): ${c.metaDescription}`).join('\n')}
+
+## Auspiciadores y alianzas
+- [Auspiciar el podcast](${abs('/auspiciadores/')}): ${A.main.value} ${A.main.label}; audiencia, canales, modalidades de colaboración y contacto comercial.
+${sponsors.map((s) => `- ${s.name} (${s.url}): ${sponsorLabel(s)}. ${s.description}`).join('\n')}
 
 ## Últimos episodios
 ${latest.map((e) => `- [${e.title}${e.guest ? ' — ' + e.guest : ''}](${watch(e.id)})`).join('\n')}

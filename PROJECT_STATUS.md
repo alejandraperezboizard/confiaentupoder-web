@@ -40,3 +40,9 @@ data/config.json · data/videos.json · scripts/sync.mjs · scripts/build.mjs ·
 ## 5 dic: Visionarias
 - Bloque "Sigue el camino" tras Episodios (home) y en cada página de tema; Visionarias en footer. Texto tomado de visionarias.academy. UTM utm_source=confiaentupoder&utm_medium=web&utm_campaign=<ubicación>; evento GA4 click_visionarias (data-where).
 - LinkedIn del podcast en footer y sameAs.
+
+## Auspiciadores (22 dic 2026)
+- Home: sección tras Impacto y antes de Episodios. Página `/auspiciadores/`: media kit y landing comercial. Datos en `data/config.json` (`sponsors`, `sponsorTypes`, `sponsorship`); guía en PUBLICAR.md.
+- El formulario es un solo componente (`contactForm` en build.mjs) usado en Colaboraciones y en /auspiciadores/.
+- Logos: MKAPAS desde mkapas.cl, Aglaya desde aglaya.cl; solo se recortó el margen transparente.
+- Audiencia: solo Chile (71%) y edad, desde Spotify (capturas de Ale, 22 dic 2026). Sin desglose por país ni género.

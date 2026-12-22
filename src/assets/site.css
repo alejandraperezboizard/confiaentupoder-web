@@ -377,3 +377,63 @@ html{scroll-padding-top:100px}
 .hero__photo img,.man-fig img,.about figure img,.ts img,.collab-fig img{aspect-ratio:2/3;object-fit:cover;border-top-left-radius:6rem;border-bottom-right-radius:6rem}
 .hero__photo::before{border-top-left-radius:6rem;border-bottom-right-radius:6rem}
 @media (max-width:767px){.hero__photo img,.man-fig img,.about figure img,.ts img,.collab-fig img,.hero__photo::before{border-top-left-radius:4rem;border-bottom-right-radius:4rem}.hero__photo img,.about figure img,.ts img,.collab-fig img{max-height:80vh}}
+
+/* Auspiciadores: componente de marcas (home y /auspiciadores/) */
+.spon-sec{padding:clamp(56px,8vw,96px) 0;border-bottom:1px solid var(--linea)}
+.spon-head{text-align:center;max-width:46rem;margin:0 auto clamp(32px,4vw,48px)}
+.spon-head .kicker{justify-content:center}
+.spon-head h2{font-size:clamp(1.8rem,3.4vw,2.7rem);margin-bottom:18px;text-wrap:balance}
+.spon-head .lead{margin:0 auto;text-wrap:balance}
+.spons{list-style:none;margin:0 auto;padding:0;display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));max-width:860px}
+.spon__logo{display:flex;align-items:center;justify-content:center;min-height:clamp(170px,18vw,210px);padding:28px;background:#fff;border:1px solid var(--linea);transition:border-color .25s}
+.spon__logo:hover{border-color:var(--taupe)}
+.spon__logo img{max-width:100%;height:auto}
+.spon__type{margin:14px 0 0;font:500 .72rem/1.5 var(--sans);letter-spacing:.06em;color:var(--tinta-2);text-align:center;text-wrap:balance}
+.spon-cta{margin:clamp(28px,4vw,40px) 0 0;text-align:center}
+.spons--full{max-width:none;gap:clamp(28px,4vw,48px)}
+.spons--full .spon__type{text-align:left;color:#8A4F33;margin-top:20px}
+.spons--full h3{margin:8px 0;font-size:1.6rem}
+.spon__d{margin:0;color:var(--tinta-2);max-width:34em}
+.spon-note{margin:clamp(32px,4vw,48px) 0 0;padding-top:20px;border-top:1px solid var(--linea)}
+/* Página /auspiciadores/ */
+.sp-hero h1{max-width:13em;font-size:clamp(2.3rem,5.4vw,4.4rem);text-wrap:balance}
+.why,.chan,.mods{display:grid;gap:clamp(28px,3vw,40px);grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+.why>div{border-top:1px solid var(--tinta);padding-top:22px}
+.why h3{margin:14px 0 8px}
+.why p,.chan p{margin:0;color:var(--tinta-2)}
+.why__src,.bars__src{margin:28px 0 0;max-width:62em}
+.figs{display:grid;gap:0 clamp(28px,4vw,56px);grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));margin-bottom:clamp(40px,5vw,64px)}
+.figs>div{display:grid;gap:8px;padding:20px 0;border-top:1px solid var(--tinta)}
+.bars-grid{max-width:760px;display:grid;gap:clamp(36px,4vw,56px)}
+.bars dl{margin:20px 0 0;display:grid;gap:14px}
+.bars dt{font-size:.92rem;line-height:1.4;color:var(--tinta-2)}
+.bars dd{margin:4px 0 0;display:flex;align-items:center;gap:10px;padding-right:46px}
+.bars__b{height:10px;background:var(--taupe);flex:none}
+.bars__v{font:500 .92rem/1 var(--sans);margin-right:-46px}
+.chan{list-style:none;margin:0;padding:0;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+.chan li{border-top:1px solid var(--linea);padding-top:18px}
+.chan h3{margin-bottom:8px;overflow-wrap:anywhere}
+.chan a{text-decoration-thickness:1px;text-underline-offset:4px}
+.mods a{display:block;border-top:1px solid var(--arena);padding:22px 0 0;text-decoration:none}
+.mods h3{font-size:1.55rem;margin-bottom:12px}
+.mods a:hover h3{color:var(--rosa)}
+.mods p,.mods ul{color:var(--arena)}
+.mods ul{list-style:none;margin:0;padding:0;font-size:.92rem}
+.mods li{padding:9px 0;border-top:1px solid rgba(203,185,164,.25)}
+.sp-form{display:grid;gap:clamp(36px,5vw,80px)}
+@media (min-width:900px){.sp-form{grid-template-columns:.9fr 1.1fr;align-items:start}}
+.sp-form h2{margin-bottom:22px}
+.sp-form .cform{margin-top:0}
+.sp-principle{margin:32px 0 0;padding-top:20px;border-top:1px solid var(--linea);color:var(--tinta-2);max-width:34em}
+/* Menú con siete enlaces */
+@media (min-width:1081px) and (max-width:1320px){.navlinks{gap:16px}.navlinks a{font-size:.86rem;white-space:nowrap}.top .top__bar{gap:20px}}
+@media (min-width:1000px){.chan{grid-template-columns:repeat(5,1fr);gap:24px}.chan h3{font-size:1.2rem}}
+/* El campo trampa del formulario no debe ensanchar la página */
+.cform input.sr{width:1px;min-height:0;padding:0;border:0}
+.bars h3 span{font:300 .92rem/1 var(--sans);letter-spacing:0;color:var(--tinta-2)}
+.bars__b{min-width:3px}.bars dd{padding-right:58px}.bars__v{margin-right:-58px}
+.aud-main{display:grid;gap:24px clamp(36px,5vw,80px);align-items:center;margin-bottom:clamp(44px,6vw,72px)}
+@media (min-width:900px){.aud-main{grid-template-columns:1fr 1fr}}
+.aud-main__n{margin:0;font:400 clamp(1.4rem,2.4vw,1.9rem)/1.25 var(--serif);max-width:15em;text-wrap:balance}
+.aud-main__n span{display:block;font-size:clamp(6.5rem,15vw,11rem);line-height:1;letter-spacing:-.03em;margin-bottom:10px;font-variant-numeric:lining-nums}
+.aud-main p:last-child{margin:0}
