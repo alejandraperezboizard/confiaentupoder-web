@@ -430,7 +430,7 @@ ${visBlock('topic-' + c.slug)}
 
 // ---------- Auspiciadores (media kit y landing comercial) ----------
 const P = cfg.sponsorship, A = P.audience;
-const bars = (title, rows) => { const max = Math.max(...rows.map((r) => r[1])); return `<div class="bars"><h3>${title}</h3><dl>${rows.map(([l, v]) => `<div><dt>${esc(l)}</dt><dd><span class="bars__b" style="width:${Math.round(v / max * 100)}%" aria-hidden="true"></span><span class="bars__v">${v}%</span></dd></div>`).join('')}</dl></div>`; };
+const bars = (title, src, rows) => { const max = Math.max(...rows.map((r) => r[1])); return `<div class="bars"><h3>${title} <span>en ${src}</span></h3><dl>${rows.map(([l, v]) => `<div><dt>${esc(l)}</dt><dd><span class="bars__b" style="width:${Math.round(v / max * 100)}%" aria-hidden="true"></span><span class="bars__v">${String(v).replace('.', ',')}%</span></dd></div>`).join('')}</dl></div>`; };
 const spBody = `
 <section class="t-hero sp-hero"><div class="wrap">
 <nav class="crumbs" aria-label="Ruta"><ol><li><a href="../">Inicio</a></li><li aria-current="page">Auspiciadores</li></ol></nav>
@@ -450,14 +450,14 @@ ${sponsorList(1, 'auspiciadores', true)}
 <div class="sec-head"><div><p class="kicker">Por qué auspiciar</p><h2 id="t-valor">Una audiencia que se queda, comenta y comparte.</h2></div></div>
 <div class="why">${P.reasons.map((r) => `<div><span class="stat__n">${esc(r.value)}</span><h3>${esc(r.title)}</h3><p>${esc(r.text)}</p></div>`).join('')}</div>
 <p class="small why__src">${esc(P.reasonsSource)}</p>
-<div class="wrapped" role="list" aria-label="Gráficas originales de Spotify Wrapped 2026">${M.annual.graphics.map(([n, alt]) => `<figure role="listitem"><picture><source type="image/webp" srcset="../assets/img/spotify-wrapped-2026-${n}.webp"><img src="../assets/img/spotify-wrapped-2026-${n}.jpg" width="600" height="800" loading="lazy" decoding="async" alt="Spotify Wrapped 2026, Confía en tu Poder. ${esc(alt)}"></picture></figure>`).join('')}</div>
+<div class="wrapped" role="list" aria-label="Gráficas originales de Spotify Wrapped 2026">${M.annual.graphics.filter(([n]) => n !== 'paises-principales').map(([n, alt]) => `<figure role="listitem"><picture><source type="image/webp" srcset="../assets/img/spotify-wrapped-2026-${n}.webp"><img src="../assets/img/spotify-wrapped-2026-${n}.jpg" width="600" height="800" loading="lazy" decoding="async" alt="Spotify Wrapped 2026, Confía en tu Poder. ${esc(alt)}"></picture></figure>`).join('')}</div>
 </div></section>
 
 <section class="alt" id="audiencia" aria-labelledby="t-aud"><div class="wrap">
 <div class="sec-head"><div><p class="kicker">Audiencia y alcance</p><h2 id="t-aud">Quiénes escuchan, y desde dónde.</h2></div>
-<p class="lead">En Spotify, los países con más escuchas en 2026 fueron ${M.annual.countries.slice(0, -1).map(esc).join(', ')} y ${esc(M.annual.countries.at(-1))}.</p></div>
+<p class="lead">${esc(A.summary)}</p></div>
 <div class="figs">${M.cumulative.items.map((i) => `<div><span class="stat__n">${esc(i.value)}</span><span class="stat__l">${esc(i.label)}</span></div>`).join('')}</div>
-<div class="bars-grid">${bars('Género', A.gender)}${bars('Edad', A.age)}${bars('Países en YouTube', A.countries)}</div>
+<div class="bars-grid">${bars('País', 'Spotify', A.countries)}${bars('Edad', 'Spotify', A.age)}${bars('Género', 'YouTube', A.gender)}</div>
 <p class="small bars__src">${esc(A.source)}</p>
 </div></section>
 

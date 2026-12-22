@@ -808,53 +808,50 @@
       ],
       "age": [
         [
-          "Menos de 35",
-          11
+          "Menos de 28",
+          4.1
+        ],
+        [
+          "28 a 34",
+          18.2
         ],
         [
           "35 a 44",
-          18
+          49.8
         ],
         [
-          "45 a 54",
-          25
+          "45 a 59",
+          24.9
         ],
         [
-          "55 a 64",
-          24
-        ],
-        [
-          "65 o más",
-          21
+          "60 o más",
+          2.8
         ]
       ],
       "countries": [
         [
-          "Argentina",
-          25
+          "Chile",
+          71
         ],
         [
-          "México",
-          18
+          "Argentina",
+          7.5
         ],
         [
           "España",
-          14
+          6.9
         ],
         [
-          "Chile",
-          12
-        ],
-        [
-          "Colombia",
-          11
+          "México",
+          3
         ],
         [
           "Estados Unidos",
-          5
+          1.7
         ]
       ],
-      "source": "Fuente: YouTube Analytics del canal, 22 de diciembre de 2025 al 21 de diciembre de 2026. Género y edad: porcentaje de espectadores identificados. Países: porcentaje de visualizaciones, orgánicas y promocionadas. Cifras redondeadas."
+      "source": "País y edad: estadísticas del programa en Spotify, consultadas en diciembre de 2026. Género: YouTube Analytics, espectadores identificados entre el 22 de diciembre de 2025 y el 21 de diciembre de 2026; incluye tráfico orgánico y promocionado.",
+      "summary": "Chile concentra el 71% de la audiencia en Spotify, seguido por Argentina, España, México y Estados Unidos."
     },
     "channels": [
       {

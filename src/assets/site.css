@@ -431,3 +431,5 @@ html{scroll-padding-top:100px}
 @media (min-width:1000px){.chan{grid-template-columns:repeat(5,1fr);gap:24px}.chan h3{font-size:1.2rem}}
 /* El campo trampa del formulario no debe ensanchar la página */
 .cform input.sr{width:1px;min-height:0;padding:0;border:0}
+.bars h3 span{font:300 .92rem/1 var(--sans);letter-spacing:0;color:var(--tinta-2)}
+.bars__b{min-width:3px}.bars dd{padding-right:58px}.bars__v{margin-right:-58px}
