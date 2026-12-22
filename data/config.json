@@ -770,8 +770,8 @@
   ],
   "sponsorship": {
     "title": "Auspiciadores y alianzas de marca | Confía en tu Poder",
-    "metaDescription": "Auspicia Confía en tu Poder®, podcast en español de Alejandra Pérez Boizard escuchado en 55 países. Audiencia, canales y modalidades de colaboración para marcas.",
-    "intro": "Confía en tu Poder® reúne a personas curiosas en torno a conversaciones largas sobre liderazgo, innovación, psicología y potencial humano. Las marcas que nos acompañan se integran a esa conversación con respeto por quien escucha.",
+    "metaDescription": "Auspicia Confía en tu Poder®, podcast chileno con el 71% de su audiencia de Spotify en Chile y alcance en 55 países. Audiencia, canales y modalidades para marcas.",
+    "intro": "Confía en tu Poder® reúne a personas curiosas en torno a conversaciones largas sobre liderazgo, innovación, psicología y potencial humano. En Spotify, el 71% de la audiencia está en Chile. Las marcas que nos acompañan se integran a esa conversación con respeto por quien escucha.",
     "reasons": [
       {
         "value": "97%",
@@ -851,7 +851,12 @@
         ]
       ],
       "source": "País y edad: estadísticas del programa en Spotify, consultadas en diciembre de 2026. Género: YouTube Analytics, espectadores identificados entre el 22 de diciembre de 2025 y el 21 de diciembre de 2026; incluye tráfico orgánico y promocionado.",
-      "summary": "Chile concentra el 71% de la audiencia en Spotify, seguido por Argentina, España, México y Estados Unidos."
+      "main": {
+        "value": "71%",
+        "label": "de la audiencia en Spotify está en Chile",
+        "text": "Para una marca que invierte en Chile, la mayor parte de quienes escuchan en Spotify está en su propio mercado. Tres de cada cuatro tienen entre 35 y 59 años.",
+        "reach": "El alcance continúa en Argentina, España, México y Estados Unidos. En 2026, el podcast se reprodujo en 55 países."
+      }
     },
     "channels": [
       {

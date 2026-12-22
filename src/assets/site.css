@@ -433,3 +433,9 @@ html{scroll-padding-top:100px}
 .cform input.sr{width:1px;min-height:0;padding:0;border:0}
 .bars h3 span{font:300 .92rem/1 var(--sans);letter-spacing:0;color:var(--tinta-2)}
 .bars__b{min-width:3px}.bars dd{padding-right:58px}.bars__v{margin-right:-58px}
+.aud-main{display:grid;gap:24px clamp(36px,5vw,80px);align-items:center;margin-bottom:clamp(44px,6vw,72px)}
+@media (min-width:900px){.aud-main{grid-template-columns:1fr 1fr}}
+.aud-main__n{margin:0;font:400 clamp(1.4rem,2.4vw,1.9rem)/1.25 var(--serif);max-width:15em;text-wrap:balance}
+.aud-main__n span{display:block;font-size:clamp(6.5rem,15vw,11rem);line-height:1;letter-spacing:-.03em;margin-bottom:10px;font-variant-numeric:lining-nums}
+.aud-main p:last-child{margin:0}
+.aud-main div p:last-child{color:var(--tinta-2)}
