@@ -21,7 +21,8 @@
 ## Auspiciadores
 Todo se edita en `data/config.json`. Cada marca es un bloque de `sponsors`:
 - `name`, `description`, `url`: nombre, descripción y web. El seguimiento UTM se agrega solo.
-- `type`: `sponsor` (Auspiciador), `own-brand` (marca fundada por Alejandra) o `partner` (Aliado estratégico). Los textos están en `sponsorTypes`.
+- `type`: `sponsor` (Auspiciador) o `partner` (Aliado estratégico). Los textos están en `sponsorTypes`.
+- `founder`: quién fundó la marca. Agrega «· Marca fundada por …» a la etiqueta. Opcional.
 - `logo`: archivo en `src/assets/img/auspiciadores/`, con fondo transparente y sin márgenes. `w` y `h` son su tamaño en píxeles; la web iguala el peso visual de todos los logos.
 - `from` y `until`: vigencia en formato `2027-03-31`. Fuera de esas fechas la marca deja de mostrarse sola. Vacío = sin límite.
 

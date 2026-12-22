@@ -69,8 +69,9 @@ const sponsors = cfg.sponsors.filter((s) => (!s.from || s.from <= todayCL) && (!
 // Misma superficie visual para todos los logos, sea cual sea su proporción.
 const LOGO_AREA = 18000;
 const logoWidth = ({ w, h }) => Math.round(Math.sqrt(LOGO_AREA * (w / h)));
+const sponsorLabel = (s) => cfg.sponsorTypes[s.type] + (s.founder ? ` · Marca fundada por ${s.founder}` : '');
 const sponsorCard = (s, d, where, full = false) => `<li class="spon"><a class="spon__logo" href="${esc(utm(s.url, 'auspiciadores', 'auspicio', where))}" target="_blank" rel="sponsored noopener" ${track('click_sponsor', `data-sponsor="${s.id}" data-where="${where}"`)}><img src="${rel(d)}assets/img/${s.logo.img}" width="${s.logo.w}" height="${s.logo.h}" style="width:${logoWidth(s.logo)}px" loading="lazy" decoding="async" alt="${esc(s.logo.alt)}"><span class="sr"> (abre la web de ${esc(s.name)})</span></a>
-<p class="spon__type">${esc(cfg.sponsorTypes[s.type])}</p>${full ? `<h3>${esc(s.name)}</h3><p class="spon__d">${esc(s.description)}</p>` : ''}</li>`;
+<p class="spon__type">${esc(sponsorLabel(s))}</p>${full ? `<h3>${esc(s.name)}</h3><p class="spon__d">${esc(s.description)}</p>` : ''}</li>`;
 const sponsorList = (d, where, full) => `<ul class="spons${full ? ' spons--full' : ''}" data-sponsors="${where}">${sponsors.map((s) => sponsorCard(s, d, where, full)).join('')}</ul>`;
 const ctaSpotify = (cls = 'btn--dark', label = 'Escúchanos en Spotify', where = '') =>
   `<a class="btn ${cls}" href="${L.spotify}" target="_blank" rel="noopener" ${track('click_spotify', `data-where="${where}"`)}>${svg('spotify', 'ico-sp')}<span>${label}</span></a>`;
@@ -201,7 +202,7 @@ const orgLd = [
   { '@type': 'Organization', '@id': ID.vis, name: 'Visionarias', url: L.visionarias, founder: { '@id': ID.host } },
   { '@type': 'Organization', '@id': ID.agl, name: 'Aglaya', url: L.aglaya, founder: { '@id': ID.host } },
 ];
-const sponsorsLd = sponsors.map((s) => (s.id === 'aglaya' ? { '@id': ID.agl } : { '@type': 'Organization', name: s.name, url: s.url, description: s.description }));
+const sponsorsLd = sponsors.map((s) => (s.id === 'aglaya' ? { '@id': ID.agl } : { '@type': 'Organization', name: s.name, url: s.url, description: s.description, ...(s.founder ? { founder: { '@type': 'Person', name: s.founder } } : {}) }));
 podLd.sponsor = sponsorsLd;
 const siteLd = { '@type': 'WebSite', '@id': ID.site, name: S.name, url: abs('/'), inLanguage: 'es', publisher: { '@id': ID.host }, about: { '@id': ID.pod } };
 
@@ -541,7 +542,7 @@ ${cats.map((c) => `- [${c.name}](${abs(`/temas/${c.slug}/`)}): ${c.metaDescripti
 
 ## Auspiciadores y alianzas
 - [Auspiciar el podcast](${abs('/auspiciadores/')}): audiencia, canales, modalidades de colaboración y contacto comercial.
-${sponsors.map((s) => `- ${s.name} (${s.url}): ${cfg.sponsorTypes[s.type]}. ${s.description}`).join('\n')}
+${sponsors.map((s) => `- ${s.name} (${s.url}): ${sponsorLabel(s)}. ${s.description}`).join('\n')}
 
 ## Últimos episodios
 ${latest.map((e) => `- [${e.title}${e.guest ? ' — ' + e.guest : ''}](${watch(e.id)})`).join('\n')}

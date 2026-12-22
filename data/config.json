@@ -732,7 +732,6 @@
   },
   "sponsorTypes": {
     "sponsor": "Auspiciador",
-    "own-brand": "Auspiciador · Marca fundada por Alejandra Pérez Boizard",
     "partner": "Aliado estratégico"
   },
   "sponsors": [
@@ -740,6 +739,7 @@
       "id": "mkapas",
       "name": "MKAPAS",
       "type": "sponsor",
+      "founder": "Carola Pavez",
       "url": "https://mkapas.cl/",
       "description": "Comunidad chilena que potencia a mujeres emprendedoras con programas, herramientas y acompañamiento para hacer crecer su negocio.",
       "logo": {
@@ -754,7 +754,8 @@
     {
       "id": "aglaya",
       "name": "Aglaya®",
-      "type": "own-brand",
+      "type": "sponsor",
+      "founder": "Alejandra Pérez Boizard",
       "url": "https://aglaya.cl/",
       "description": "Marca chilena de rituales, aromas, joyas y objetos creados con intención para una vida auténtica.",
       "logo": {
