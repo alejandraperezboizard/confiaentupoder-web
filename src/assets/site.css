@@ -404,8 +404,7 @@ html{scroll-padding-top:100px}
 .why__src,.bars__src{margin:28px 0 0;max-width:62em}
 .figs{display:grid;gap:0 clamp(28px,4vw,56px);grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));margin-bottom:clamp(40px,5vw,64px)}
 .figs>div{display:grid;gap:8px;padding:20px 0;border-top:1px solid var(--tinta)}
-.bars-grid{display:grid;gap:clamp(36px,4vw,56px)}
-@media (min-width:900px){.bars-grid{grid-template-columns:repeat(3,1fr)}}
+.bars-grid{max-width:760px;display:grid;gap:clamp(36px,4vw,56px)}
 .bars dl{margin:20px 0 0;display:grid;gap:14px}
 .bars dt{font-size:.92rem;line-height:1.4;color:var(--tinta-2)}
 .bars dd{margin:4px 0 0;display:flex;align-items:center;gap:10px;padding-right:46px}
@@ -438,4 +437,3 @@ html{scroll-padding-top:100px}
 .aud-main__n{margin:0;font:400 clamp(1.4rem,2.4vw,1.9rem)/1.25 var(--serif);max-width:15em;text-wrap:balance}
 .aud-main__n span{display:block;font-size:clamp(6.5rem,15vw,11rem);line-height:1;letter-spacing:-.03em;margin-bottom:10px;font-variant-numeric:lining-nums}
 .aud-main p:last-child{margin:0}
-.aud-main div p:last-child{color:var(--tinta-2)}

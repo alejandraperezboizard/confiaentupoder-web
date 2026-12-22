@@ -796,16 +796,6 @@
     ],
     "reasonsSource": "Fuente: Spotify Wrapped 2026. Son métricas anuales que comparan con otros programas de Spotify.",
     "audience": {
-      "gender": [
-        [
-          "Mujeres",
-          64
-        ],
-        [
-          "Hombres",
-          36
-        ]
-      ],
       "age": [
         [
           "Menos de 28",
@@ -828,34 +818,11 @@
           2.8
         ]
       ],
-      "countries": [
-        [
-          "Chile",
-          71
-        ],
-        [
-          "Argentina",
-          7.5
-        ],
-        [
-          "España",
-          6.9
-        ],
-        [
-          "México",
-          3
-        ],
-        [
-          "Estados Unidos",
-          1.7
-        ]
-      ],
-      "source": "País y edad: estadísticas del programa en Spotify, consultadas en diciembre de 2026. Género: YouTube Analytics, espectadores identificados entre el 22 de diciembre de 2025 y el 21 de diciembre de 2026; incluye tráfico orgánico y promocionado.",
+      "source": "País y edad: estadísticas del programa en Spotify, consultadas en diciembre de 2026.",
       "main": {
         "value": "71%",
         "label": "de la audiencia en Spotify está en Chile",
-        "text": "Para una marca que invierte en Chile, la mayor parte de quienes escuchan en Spotify está en su propio mercado. Tres de cada cuatro tienen entre 35 y 59 años.",
-        "reach": "El alcance continúa en Argentina, España, México y Estados Unidos. En 2026, el podcast se reprodujo en 55 países."
+        "text": "Para una marca que invierte en Chile, la mayor parte de quienes escuchan en Spotify está en su propio mercado. Tres de cada cuatro tienen entre 35 y 59 años."
       }
     },
     "channels": [

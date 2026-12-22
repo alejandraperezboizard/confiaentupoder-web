@@ -456,9 +456,9 @@ ${sponsorList(1, 'auspiciadores', true)}
 <section class="alt" id="audiencia" aria-labelledby="t-aud"><div class="wrap">
 <div class="sec-head"><div><p class="kicker">Audiencia y alcance</p><h2 id="t-aud">En Spotify, una audiencia chilena con alcance internacional.</h2></div></div>
 <div class="aud-main"><p class="aud-main__n"><span>${esc(A.main.value)}</span> ${esc(A.main.label)}</p>
-<div><p class="lead">${esc(A.main.text)}</p><p>${esc(A.main.reach)}</p></div></div>
+<div><p class="lead">${esc(A.main.text)}</p></div></div>
 <div class="figs">${M.cumulative.items.map((i) => `<div><span class="stat__n">${esc(i.value)}</span><span class="stat__l">${esc(i.label)}</span></div>`).join('')}</div>
-<div class="bars-grid">${bars('País', 'Spotify', A.countries)}${bars('Edad', 'Spotify', A.age)}${bars('Género', 'YouTube', A.gender)}</div>
+<div class="bars-grid">${bars('Edad', 'Spotify', A.age)}</div>
 <p class="small bars__src">${esc(A.source)}</p>
 </div></section>
 

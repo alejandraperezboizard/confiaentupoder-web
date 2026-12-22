@@ -45,4 +45,4 @@ data/config.json · data/videos.json · scripts/sync.mjs · scripts/build.mjs ·
 - Home: sección tras Impacto y antes de Episodios. Página `/auspiciadores/`: media kit y landing comercial. Datos en `data/config.json` (`sponsors`, `sponsorTypes`, `sponsorship`); guía en PUBLICAR.md.
 - El formulario es un solo componente (`contactForm` en build.mjs) usado en Colaboraciones y en /auspiciadores/.
 - Logos: MKAPAS desde mkapas.cl, Aglaya desde aglaya.cl; solo se recortó el margen transparente.
-- Audiencia: país y edad desde Spotify (capturas de Ale, 22 dic 2026); género desde YouTube Analytics.
+- Audiencia: solo Chile (71%) y edad, desde Spotify (capturas de Ale, 22 dic 2026). Sin desglose por país ni género.
